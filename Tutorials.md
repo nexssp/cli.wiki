@@ -1,3 +1,7 @@
+## Text Tutorials
+
+under construction..
+
 ## Video Tutorials (WIP)
 
 [New **Innovative** and **Evolutionary** _Programming_ Tool](https://www.youtube.com/watch?v=eCxKYMtALDU)  
