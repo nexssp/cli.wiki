@@ -1,6 +1,6 @@
 # This functionality doesn't work yet. Please go to manual installation
 
-[Manual Installation](Manual-Install)
+[Manual Installation](Manual-Installation)
 
 You can install nexss by npm command
 `npm i nexss`
