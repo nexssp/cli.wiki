@@ -4,6 +4,7 @@
   - [Manual Installation](Manual-Installation)
   - [First Run](Compile-program-in-any-language)
   - [Cheat sheet](Cheat-sheet)
+  - [Multiple OSes](Multiple-OSes)
 - Nexss Programmer Parts
   - [Files](Files)
   - [Projects](Projects)
