@@ -1,8 +1,7 @@
-## Compile and Run any program
-
+## Compile and Run Program
 Now over 30 programming languages implemented
 
-This will install compiler for your language. 
+This will install the compiler for your programming language. 
 `nexss myprogram.php` or `nexss myprogram.js` # nexss myprogram.[language extension]
 
 ```sh
