@@ -8,6 +8,7 @@ This will install compiler for your language. It allows you also to select from 
 ```sh
 nexss myprogram.rs # This will download compiler (if not installed) and run rust program
 nexss myprogram.java # The same just for java
+...
 # And this is for over 30 programming languages
 ```
 
