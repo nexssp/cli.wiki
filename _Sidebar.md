@@ -9,6 +9,7 @@
 - Nexss Programmer Parts
   - [Files](Files)
   - [Projects](Projects)
+  - [Languages](Languages)
   - [Errors Solution](Errors-Solution)
   - [Packages](Packages)
   - [Sequences](Sequences)
