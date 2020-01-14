@@ -25,6 +25,8 @@ nexss file add myprogram.js
 
 ## Combine many languages with Nexss Programmer Project
 
+more about: [Nexss Programmer Projects](https://github.com/nexssp/cli/wiki/Projects)
+
 ```sh
 nexss project new My Project
 nexss file add myfile.js # Then select Default or HelloWorld template
