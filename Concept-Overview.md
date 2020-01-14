@@ -38,7 +38,7 @@ nexss start # will run the programs in sequence so each program can modify data 
 ```
 Below image shows concept of sequences by passing file by file (JSON). Data is passed as JSON (Default format).
 
-**Default.[lang extension]** and **HelloWorld.[lang extension]** packages are the base for your new templates/files for JSON data.
+**Default.[lang extension]** and **HelloWorld.[lang extension]** templates are the base for your new templates/files for JSON data.
 
 ```sh
 nexss Nexss/PackageBrowser
