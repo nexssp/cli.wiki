@@ -2,7 +2,7 @@
 
 Now over 30 programming languages implemented
 
-This will install compiler for your language. It allows you also to select from predefined templates..
+This will install compiler for your language. It allows you also to select from predefined templates:
 `nexss myprogram.php` or `nexss myprogram.js` # nexss myprogram.[language extension]
 
 ```sh
