@@ -9,10 +9,11 @@
 - Nexss Programmer Parts
   - [Overview](Convept-Overview)
   - [Files](Files)
+  - [Sequences](Sequences)
   - [Projects](Projects)
   - [Languages](Languages)
   - [Errors Solution](Errors-Solution)
+  - [Commands](Commands)
   - [Packages](Packages)
-  - [Sequences](Sequences)
   - [Config](Config)
   - [Server](Server)
