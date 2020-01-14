@@ -2,15 +2,21 @@
 
 Now over 30 programming languages implemented
 
-This will install compiler for your language. It allows you also to select from predefined templates:
+This will install compiler for your language. 
 `nexss myprogram.php` or `nexss myprogram.js` # nexss myprogram.[language extension]
 
 ```sh
 nexss myprogram.rs # This will download compiler (if not installed) and run rust program
 nexss myprogram.java # The same just for java
-...
-# And this is for over 30 programming languages
+... # And this is for over 30 programming languages
 ```
+
+## Use Predefined Templates
+
+```sh
+nexss file add myprogram.js
+```
+![Nexss Programmer Template Select](https://github.com/nexssp/cli/blob/master/wiki/nexssProgrammer-SelectTemplateExampleCLI.png)
 
 ## Combine with Nexss Programmer Project
 
