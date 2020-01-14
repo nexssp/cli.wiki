@@ -6,8 +6,6 @@ Please install [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/) fir
 **notice:** if you have an issue like: "execution of this script is disabled" OR "get-help about_signig" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
 
 ```sh
-# npm i nexss -g #WIP/SOON
-# For now:
 git clone --recurse-submodules https://github.com/nexssp/cli.git
 cd cli
 npm link
