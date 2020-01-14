@@ -2,6 +2,7 @@
 - Getting Started
   - [Quick Start](Quick-Start)
   - [Manual Installation](Manual-Installation)
+  - [Exe Installer](Exe-Installer)
   - [First Run](Compile-program-in-any-language)
   - [Cheat sheet](Cheat-sheet)
   - [Tutorials](Tutorials)
