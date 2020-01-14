@@ -46,3 +46,12 @@ sequences:
     - name: src/readData2.rb
     - name: Template --name=myname --file=mytemplate3.pug
 ```
+## Config Commands
+
+### `nexss config get`
+```sh
+nexss config get --configPath $::env(NEXSS_PACKAGES_PATH)/$txt --json
+```
+
+
+### `nexss config set`
