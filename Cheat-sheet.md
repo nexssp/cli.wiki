@@ -1,7 +1,7 @@
 ```sh
 nexss project new myproject # or nexss p new myproject
 cd myproject
-nexss start # or nexss s      - run the project
+nexss start # OR nexss s OR nexss .     - run the project
 nexss s --server # if you don't have specified server, this will start the server at 127.0.0.1
 # path in the url becoming sequence eg.
 # http://localhost:8080/myseq1/abc will load myseq/abc sequence
