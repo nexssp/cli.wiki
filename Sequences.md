@@ -4,8 +4,12 @@ Nexss PROGRAMMER allow to use sequences to have multiple files section. Eg
 
 ```yml
 sequences:
-  myseq1:
-    - name: src/myfile.js
-    - name: src/my.rb
-    - name: Template --name=myname
+  open_file:
+    - name: src/open.tcl
+    - name: Data/Show --showFields=fileData
+    - name: Template --name=myname.jade
+  read_data:
+    - name: src/readdata.r
+  www:
+    - name: src/serverWWW.rs
 ```
