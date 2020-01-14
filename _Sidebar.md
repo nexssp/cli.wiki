@@ -25,3 +25,4 @@
 - Other
   - [Related Links](Links)
   - [Troubleshooting](Troubleshooting)
+  - [Donate](Donate)
