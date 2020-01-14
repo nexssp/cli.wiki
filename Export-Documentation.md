@@ -1,0 +1,1 @@
+To export this wiki documentation please use git clone {project_url}.wiki .
