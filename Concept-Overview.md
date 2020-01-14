@@ -30,7 +30,9 @@ nexss file add myfile.r # The same Default or HelloWorld
 nexss file add myfile.lua # The same here for the template
 nexss start # will run the programs in sequence so each program can modify data and pass to another one
 ```
-Below image shows concept of passing file by file. Data is passed as JSON (Default format).
+Below image shows concept of sequences by passing file by file (JSON). Data is passed as JSON (Default format).
+
+Default and Hello World packages are the base for your new templates/files for JSON data.
 
 ```sh
 nexss Nexss/PackageBrowser
