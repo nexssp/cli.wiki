@@ -13,10 +13,11 @@ This will add some extra tests:
 ```
 Example:
 
-`nexss src\my.cpp --test`
+`nexss src\my.cpp --test` # This is with the template HelloWorld.cpp
 
 ```json
 {"start":1579006843743,"cwd":"C:\\xdata\\FinalTestNexss\\FileTest","debug":true,"_":
 [],"test":true,"number":369369,"string":"This is string","Unicode":
-"½¼¾¿®¢£¤¥§óęśćźżÓŚĆŹŻäöüß€яшдфгчйкльжѠ","transformWorks":"ąęćśŻó","outputCPP":"Hello from C++ 17!"}
+"½¼¾¿®¢£¤¥§óęśćźżÓŚĆŹŻäöüß€яшдфгчйкльжѠ","transformWorks":"ąęćśŻó",
+"outputCPP":"Hello from C++ 17!"}
 ```
