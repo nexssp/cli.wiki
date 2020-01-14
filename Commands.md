@@ -1,6 +1,8 @@
+Commands works only in **Nexss Programmer Project** as they are specified/being saved in the config file **_nexss.yml**
+
 ## init command
 
-Command 'init' is special because this one is run during package installation.
+Command 'init' is special because this one is run during package installation. You can specify there like 'npm install' or any package manager installation.
 
 Also command `nexss pkg init` will run on all packages the 'init' command if specified.
 
@@ -8,6 +10,7 @@ Also command `nexss pkg init` will run on all packages the 'init' command if spe
 ### Commands (similar npm scripts)
 
 ```sh
+nexss cmd
 nexss command add directorylist ls -la # nexss command add [name] [...command]
 nexss cmd add mycommand ls -la # also aliast is c
 nexss cmd add executeNexssBegin nexss nexssBegin.js # execute nexss statement through command
