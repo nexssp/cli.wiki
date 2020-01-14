@@ -17,7 +17,8 @@ nexss pkg init # install all packages dependencies. It is run during first run o
 
 # Add Packages/Actions
 # Adds Show Desktop to the package
-nexss pkg add Keyboard --type="#d" --copyPackage --saveNexss --forceNexss # copyPackage will copy Nexss Package to your project (and you can modify it).
+# copyPackage will copy Nexss Package to your project (and you can modify it).
+nexss pkg add Keyboard --type="#d" --copyPackage --saveNexss --forceNexss 
 
 # Specific language commands
 nexss js # display all available specific language commands
@@ -28,5 +29,6 @@ nexss js errors # displays errors and supports available for particular language
 # Config (nexss config)
 nexss config get --json
 nexss config get --json --select sequences # for now the select only works with --json flag
-nexss config get --configPath c:/Users/mapoart/.nexss/packages/Demos/Start --select sequences --json # for --select only JSON works.
+# for --select only JSON works for now.
+nexss config get --configPath c:/Users/mapoart/.nexss/packages/Demos/Start --select sequences --json 
 ```
