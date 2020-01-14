@@ -11,3 +11,12 @@ This will add some extra tests:
    "Unicode": "½¼¾¿®¢£¤¥§óęśćźżÓŚĆŹŻäöüß€яшдфгчйкльжѠ"
 }
 ```
+Example:
+
+`nexss src\my.cpp --test`
+
+```json
+{"start":1579006843743,"cwd":"C:\\xdata\\FinalTestNexss\\FileTest","debug":true,"_":
+[],"test":true,"number":369369,"string":"This is string","Unicode":
+"½¼¾¿®¢£¤¥§óęśćźżÓŚĆŹŻäöüß€яшдфгчйкльжѠ","transformWorks":"ąęćśŻó","outputCPP":"Hello from C++ 17!"}
+```
