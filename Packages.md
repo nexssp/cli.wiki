@@ -1,0 +1,21 @@
+## Packages Commands Examples
+
+All packages help can be shown by `nexss <packageName> help` eg. `nexss Id help`
+
+```sh
+nexss Id # returns unique id
+nexss Id --fields=cuid # returns only field cuid
+nexss Blender
+nexss Clipboard # receive clipboard value nexss Clipboard help for more
+nexss Convert/VideoToGif --file=myfile.mp4
+nexss Input/OCR --file=myimage.jpg
+nexss Keyboard --type="#s" # WIN + s
+nexss Keyboard --type="#d" # WIN + d / Show Desktop
+nexss Keyboard --type="#b" # WIN + b / Show Taskbar
+nexss Mouse/Move --x=1 --y=20
+nexss Mouse/MoveToImage --image=1
+nexss Nexss/PackageBrowser
+nexss Select/Area # After selecting area returns selection coordinates X1,Y1,X2,Y2
+nexss Screen/Capture --file=123123.png # OR as below PIPE
+echo {"file":"myfile.jpg"} | nexss Mouse/MoveToImage
+```
