@@ -1,0 +1,5 @@
+- [Home](https://github.com/nexssp/cli/wiki)
+- Getting Started
+  - [Quick Start](Quick-Start)
+  - [Manual Installation](Manual-Installation)
+  - [First Run](Compile-program-in-any-language)
