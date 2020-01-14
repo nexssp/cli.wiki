@@ -1,6 +1,5 @@
 Each Nexss Programmer Project uses the config file which allows to specify your configuration.
-
-WIP - More explanation soon
+Config is located in the root directory of the Nexss Project: **./_nexss.yml**
 
 ## Config file example
 
@@ -11,6 +10,11 @@ debug: true
 data: # Add your custom data to pass in
   x: 1
   y: 2
+  arr:
+    - myval
+    - 3
+    - "test"
+    - 369
   content: |-
     asdasd
     sdda
