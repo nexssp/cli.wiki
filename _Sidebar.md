@@ -14,6 +14,5 @@
   - [Errors Solution](Errors-Solution)
   - [Packages](Packages)
   - [Sequences](Sequences)
-  - [Languages Package Managers](Language-Package-Managers)
   - [Config](Config)
   - [Server](Server)
