@@ -11,6 +11,10 @@ nexss myprogram.java # The same just for java
 ... # And this is for over 30 programming languages
 ```
 
+## Get solution for your error
+
+Nexss Programmer allows you to configure solutions for the languages, so when error appears solution is automatically displayed with the error so you can fix it immediatelly.
+
 ## Use Predefined Templates
 
 ```sh
