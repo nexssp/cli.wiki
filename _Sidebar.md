@@ -18,6 +18,8 @@
   - [Config](Config)
   - [Processes](Processes)
   - [Server](Server)
+- Development of Packages/Projects
+  - [Debugging](Debugging)
 - Other
   - [Related Links](Links)
   - [Troubleshooting](Troubleshooting)
