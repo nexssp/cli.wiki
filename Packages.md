@@ -1,3 +1,7 @@
+To see packages available:
+nexss pkg list
+nexss Nexss help
+
 ## Packages Commands Examples
 
 All packages help can be shown by `nexss <packageName> help` eg. `nexss Id help`
