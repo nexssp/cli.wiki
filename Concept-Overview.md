@@ -21,4 +21,10 @@ nexss file add myfile.r # The same Default or HelloWorld
 nexss file add myfile.lua # The same here for the template
 nexss start # will run the programs in sequence so each program can modify data and pass to another one
 ```
+Below image shows concept of passing file by file. Data is passed as JSON (Default format).
+
+```sh
+nexss Nexss/PackageBrowser
+```
+
 ![Nexss Programmer Sequence](https://github.com/nexssp/cli/blob/master/wiki/packageBrowser_nexssPorgrammer20.png)
