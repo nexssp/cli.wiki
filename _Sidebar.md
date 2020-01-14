@@ -4,3 +4,11 @@
   - [Manual Installation](Manual-Installation)
   - [First Run](Compile-program-in-any-language)
   - [Cheat sheet](Cheat-sheet)
+- Nexss Programmer Parts
+  - [Files](Files)
+  - [Projects](Projects)
+  - [Errors Solution](Errors Solution)
+  - [Packages](Packages)
+  - [Sequences](Sequences)
+  - [Languages Package Managers]
+  - [Config](Config)
