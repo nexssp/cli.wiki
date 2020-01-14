@@ -13,7 +13,7 @@ commands:
 
 Command 'init' is special because this one is run during package installation. You can specify there like 'npm install' or any package manager installation.
 
-Also command `nexss pkg init` will run on all packages the 'init' command if specified.
+Instruction `nexss pkg init` will run on all packages which are available on the system if the 'init' command is specified.
 
 
 ### Commands (similar npm scripts)
