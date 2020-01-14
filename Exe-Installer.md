@@ -4,4 +4,4 @@ Just download installer: <a id="raw-url" href="https://github.com/nexssp/install
 
 ![Nexss Programmer Exe Install](https://github.com/nexssp/cli/blob/master/wiki/nexssExeInstallatorWindows.png)
 
-More about how the install process looks please go to the [Manual Install](Manual-Install) Section.
+More about how the install process looks please go to the [Manual Install](Manual-Installation) Section.
