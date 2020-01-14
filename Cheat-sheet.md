@@ -9,7 +9,7 @@ nexss s --verbose # this will display all extra information during run
 nexss project info # or nexss p i - display info about project
 ```
 
-# Packages (Also Examples of Nexss Projects)
+# Packages (Nexss Projects)
 ```sh
 nexss pkg list --json # list of available packages
 nexss pkg l ocr --json # Search for OCR packages with json output
