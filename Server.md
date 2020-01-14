@@ -8,4 +8,10 @@ nexss start --server # this will start the server
 examples of urls:
 http://localhost:8080/**mysequence1** # this will run sequence **mysequence**
 
+Change configuration (_nexss.yml) for the server
 
+```yml
+server:
+  - host: *
+  - port: 8888
+```
