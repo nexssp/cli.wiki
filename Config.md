@@ -1,6 +1,8 @@
 Each Nexss Programmer Project uses the config file which allows to specify your configuration.
 Config is located in the root directory of the Nexss Project: **./_nexss.yml**
 
+More About Projects: [Nexss Programmer Projects](Projects)
+
 ## Config file example
 
 ```yaml
