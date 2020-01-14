@@ -1,5 +1,12 @@
 Commands works only in **Nexss Programmer Project** as they are specified/being saved in the config file **_nexss.yml**
 
+Example **_nexss.yml** commands part
+```yml
+commands:
+  - name: mycommand
+    command: ls -l
+```
+
 ## init command
 
 Command 'init' is special because this one is run during package installation. You can specify there like 'npm install' or any package manager installation.
