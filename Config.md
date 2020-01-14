@@ -7,6 +7,9 @@ WIP - More explanation soon
 ```yaml
 name: myproject
 debug: true
+data: # Add your custom data to pass in
+  x: 1
+  y: 2
 author: Marcin Polak mapoart@gmail.com
 files:
   - name: myfile.tcl # You can use files
