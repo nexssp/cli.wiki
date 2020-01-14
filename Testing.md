@@ -21,3 +21,16 @@ Example:
 "½¼¾¿®¢£¤¥§óęśćźżÓŚĆŹŻäöüß€яшдфгчйкльжѠ","transformWorks":"ąęćśŻó",
 "outputCPP":"Hello from C++ 17!"}
 ```
+# Custom Data to pass in
+
+You can add custom data to pass from _nexss.yml (config for nexss project)
+
+```yml
+name: FileTest
+debug: true
+data:
+  x: 1
+  y: 2
+files:
+  - name: src/my.r
+```
