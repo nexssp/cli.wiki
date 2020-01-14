@@ -3,15 +3,22 @@ nexss file list # list files for actual project (the same as nexss f l)
 nexss file add # add file with selection
 nexss file add myfile.js --template notdefault.js
 ```
+Sometimes template file needs extra libraries or files or commands to run. You can do this by creating the file (as example below) and specify:
+- **files**: _Array_ ["folder/file","file.ext"] - files to copy
+- **commands**: _Array_ ["mv source dest","ps"] - commands to run after files are copied
+- **repos**: _Array_ this is just to keep repositories (nothing is run)
+- **descriptions**: _Array_ - displays messages after file is added
 
-When file has additonal file like abc.ahk has abc.ahk.js extra operations will be performed like: copy files, shell commands
+Example: Template is name **Default.ahk**, so below file with config for the template is called **Default.ahk.js**
 
 ```js
-// additional info for templates like copy extra libraries.
-// in this case library needs JSONParser.ahk so lets specify it.
 const config = {
   files: ["3rdPartyLibraries/JSONParser.ahk"],
-  commands: ["ls -la"]
+  commands: ["ls -la","some second command"],
+  repos: ["https://github.com/dbohdan/jimhttp"],
+  descriptions: [
+    "This information will be displayed after all files are copied and commands run."
+  ]
 };
 
 module.exports = config;
