@@ -6,11 +6,21 @@ WIP - More explanation soon
 
 ```yaml
 name: myproject
+author: Marcin Polak mapoart@gmail.com
 debug: true
 data: # Add your custom data to pass in
   x: 1
   y: 2
-author: Marcin Polak mapoart@gmail.com
+  content: |-
+    asdasd
+    sdda
+    sdasdasd
+  paragraph: >
+    Blank nexss paragraph
+
+    another one
+
+    another  
 files:
   - name: myfile.tcl # You can use files
   - name: 'Keyboard --type="{LWin}"' # packages (global and local)
