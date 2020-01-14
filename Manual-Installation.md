@@ -1,0 +1,24 @@
+Please install [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/) first.
+
+**WINDOWS USERS:** Nexss Programmer is using Scoop for installing language related compilers, builders etc. If you have issues with older system(s) please use **Powershell** with Powershell Core and .NET Framework 4.5. More inforamtion please see:
+[Scoop Website](https://scoop.sh/) or [Scoop Quick Start](https://github.com/lukesampson/scoop/wiki/Quick-Start)
+
+**notice:** if you have an issue like: "execution of this script is disabled" OR "get-help about_signig" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
+
+```sh
+# npm i nexss -g #WIP/SOON
+# For now:
+git clone --recurse-submodules https://github.com/nexssp/cli.git
+cd cli
+npm link
+cd ..
+nexss
+                ____
+|..          | |             ``..      ..''             ..''''             ..''''
+|  ``..      | |______           ``..''              .''                .''
+|      ``..  | |                 ..'`..           ..'                ..'
+|          ``| |___________  ..''      ``.. ....''             ....''
+Programmer 2.0.6, NodeJS v12.13.1
+...
+Here will be menu displayed with your options.
+```
