@@ -16,3 +16,13 @@ config.env - optional environment variable file
 ```
 
 note: you can create platform specific code just to create new project inside the folder eg `nexss p new win32`
+
+## Environment variables
+
+You can add evironment variables for particular project by adding the config.env file like that:
+
+```env
+<!-- config.env -->
+MYENV1=myvar
+```
+
