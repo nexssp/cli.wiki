@@ -1,4 +1,3 @@
-
 ```sh
 nexss project new myproject # or nexss p new myproject
 cd myproject
@@ -8,25 +7,29 @@ nexss s --server # if you don't have specified server, this will start the serve
 # http://localhost:8080/myseq1/abc will load myseq/abc sequence
 nexss s --verbose # this will display all extra information during run
 nexss project info # or nexss p i - display info about project
+```
 
-# Packages (nexss packages)
+# Packages (Also Examples of Nexss Projects)
+```sh
 nexss pkg list --json # list of available packages
 nexss pkg l ocr --json # Search for OCR packages with json output
 nexss package list video # List Video related packages
 nexss pkg init # install all packages dependencies. It is run during first run of nexss.
-
 # Add Packages/Actions
 # Adds Show Desktop to the package
 # copyPackage will copy Nexss Package to your project (and you can modify it).
 nexss pkg add Keyboard --type="#d" --copyPackage --saveNexss --forceNexss 
-
+```
 # Specific language commands
+```sh
 nexss js # display all available specific language commands
 nexss js pm # displays package managers available for JavaScript/NodeJS (select your language).
 nexss js compilers # displays compilers
 nexss js errors # displays errors and supports available for particular language
+```
 
 # Config (nexss config)
+```sh
 nexss config get --json
 nexss config get --json --select sequences # for now the select only works with --json flag
 # for --select only JSON works for now.
