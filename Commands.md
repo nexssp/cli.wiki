@@ -5,6 +5,8 @@ Example **_nexss.yml** commands part
 commands:
   - name: mycommand
     command: ls -l
+  - name: init
+    command: npm install
 ```
 
 ## init command
