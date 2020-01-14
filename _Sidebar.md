@@ -7,8 +7,8 @@
 - Nexss Programmer Parts
   - [Files](Files)
   - [Projects](Projects)
-  - [Errors Solution](Errors Solution)
+  - [Errors Solution](Errors-Solution)
   - [Packages](Packages)
   - [Sequences](Sequences)
-  - [Languages Package Managers]
+  - [Languages Package Managers](Language-Package-Managers)
   - [Config](Config)
