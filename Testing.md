@@ -23,7 +23,7 @@ Example:
 ```
 # Custom Data to pass in
 
-You can add custom data to pass from _nexss.yml (config for nexss project)
+You can add custom data to pass from _nexss.yml (config for nexss project) more here [Nexss Programmer Config](Config)
 
 ```yml
 name: FileTest
