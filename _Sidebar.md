@@ -12,7 +12,7 @@
   - [Sequences](Sequences)
   - [Projects](Projects)
   - [Languages](Languages)
-  - [Errors Solution](Errors-Solution)
+  - [Errors Solutions](Errors-Solutions)
   - [Commands](Commands)
   - [Packages](Packages)
   - [Config](Config)
