@@ -23,7 +23,7 @@ nexss file add myprogram.js
 ```
 ![Nexss Programmer Template Select](https://github.com/nexssp/cli/blob/master/wiki/nexssProgrammer-SelectTemplateExampleCLI.png)
 
-## Combine with Nexss Programmer Project
+## Combine many languages with Nexss Programmer Project
 
 ```sh
 nexss project new My Project
