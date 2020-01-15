@@ -4,6 +4,8 @@ Nexss PROGRAMMER allow to use sequences to have multiple files section. Eg
 
 ```yml
 sequences:
+  default: # this sequence fill run first (if there is no files section in the config)
+    - name: boot.py
   open_file:
     - name: src/open.tcl
     - name: Data/Show --showFields=fileData
