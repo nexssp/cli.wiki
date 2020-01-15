@@ -19,7 +19,7 @@ module.exports = {
 
 ### Custom for each project
 
-You can add or ovewrite already defined errors in the _nexss.yml like example below.
+You can add or ovewrite already defined errors in the _nexss.yml like example below. Below will overwrite the same error solution as defined on the language so you can have possibility to display different error solutions per projects/packages.
 
 ```yml
 errors:
