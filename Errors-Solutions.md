@@ -1,13 +1,13 @@
-### Errors Solutions
+Nexss PROGRAMMER also shows possible solutions to the issue you may come up. You can also configure your own error solution definitions (regexp or string) in the **_nexss.yml** config file eg:
 
-Nexss PROGRAMMER also shows possible solutions to the issue you may come up. You can also configure your own error parsers (regexp or string) in the \_nexss.yml config file eg:
+![Nexss Programmer Errors Solutions Example](https://github.com/nexssp/cli/raw/master/wiki/nexssProgrammer-errorSolutionExample.png)
 
-```yml
-errors:
-  "address already in use :::(.*?)\r\n": "Find process and kill it by: nexss ps find port <found1> && nexss ps stop <founded pid>"
-```
+### Syntax
+**"error (.*?)":"solution text <found1>"**
 
-### Config Example 
+Example: "xyz '(.*?)' abc" - this will find eg "xyz '**myerror**' abc" - the \<found1\> will have value **myerror**
+
+### Language Config Example 
 ```js
 module.exports = {
   "warning: unused variable '(.*?)'":
@@ -15,4 +15,12 @@ module.exports = {
 };
 ```
 
-![Nexss Programmer Errors Solutions Example](https://github.com/nexssp/cli/raw/master/wiki/nexssProgrammer-errorSolutionExample.png)
+### Custom for each project
+
+You can add or ovewrite already defined errors in the _nexss.yml like example below.
+
+```yml
+errors:
+  "address already in use :::(.*?)\r\n": "Find process and kill it by: nexss ps find port <found1> && nexss ps stop <founded pid>"
+```
+
