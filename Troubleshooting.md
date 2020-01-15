@@ -3,6 +3,12 @@
 ERROR: Could not find 'nexss' script in 'bin' folder, aborting...
 
 You are running 'nexss' command in the Nexss Programmer installation folder eg. **c:\Users\mapoart\.nexss\cli**
+Solution: Please move to other folder as you cannot run from it.
+
+## Languages Related
+### Auto Hot Key Language (.ahk)
+
+When you add file to the project and run, you need to correct the path of the imported library for **JSON **(add **src/** at the beginig).
 
 ## Windows 7 Issues
 
