@@ -1,6 +1,7 @@
 ```sh
 nexss file list # list files for actual project (the same as nexss f l)
 nexss file add # add file with selection
+
 # Languages related don't have extensions:
 nexss file add myfile.js --template helloWorld 
 
