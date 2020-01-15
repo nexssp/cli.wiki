@@ -8,10 +8,12 @@ Nexss PROGRAMMER also shows possible solutions to the issue you may come up duri
 Example: "xyz '(.*?)' abc" - this will find eg "xyz '**myerror**' abc" - the \<found1\> will have value **myerror**
 
 ### Language Config Example 
+Each Language has file with errors definition eg for c++: C:/Users/mapoart/.nexss/languages/language_cpp.git/nexss.cpp.errors.js and looks like below:
 ```js
 module.exports = {
   "warning: unused variable '(.*?)'":
-    "Variable '<found1>' is declared but never used. Please delete variable declaration or use it somewere in your code."
+    "Variable '<found1>' is declared but never used. Please delete variable declaration or use it somewere in your code.",
+  "second error":"second solution" //...
 };
 ```
 
