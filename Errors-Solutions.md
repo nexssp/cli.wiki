@@ -1,4 +1,4 @@
-Nexss PROGRAMMER also shows possible solutions to the issue you may come up. You can also configure your own error solution definitions (regexp or string) in the **_nexss.yml** config file eg:
+Nexss PROGRAMMER also shows possible solutions to the issue you may come up during development. You can also configure your own errors solutions definitions (regexp or string) in the **_nexss.yml** config file eg:
 
 ![Nexss Programmer Errors Solutions Example](https://github.com/nexssp/cli/raw/master/wiki/nexssProgrammer-errorSolutionExample.png)
 
