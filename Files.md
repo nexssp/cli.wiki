@@ -11,7 +11,7 @@ nexss file add myfile.js --template c:\templates\template1.js
 
 ## Templates - Languages configuration
 
-Languages configuration are in the **c:/Users/<yourusername>/.nexss/languages/**
+Languages configuration are in the **c:/Users/\<yourusername\>/.nexss/languages/**
 
 Sometimes template file needs extra libraries or files or commands to run. You can do this by creating the file (as example below) and specify:
 - **files**: _Array_ ["folder/file","file.ext"] - files to copy
