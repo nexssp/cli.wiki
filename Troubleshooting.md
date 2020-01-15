@@ -1,3 +1,13 @@
-### Powershell Issues
+## Nexss Command issues
+
+ERROR: Could not find 'nexss' script in 'bin' folder, aborting...
+
+You are running 'nexss' command in the Nexss Programmer installation folder eg. **c:\Users\mapoart\.nexss\cli**
+
+## Windows 7 Issues
+
+To Install Powershell you need to install WMF5.1 from Microsoft Website: [WMF 5.1 - Windows Management Framework](http://aka.ms/wmf5download)
+
+## Powershell Issues
 
 if you have an issue like: "execution of this script is disabled" OR "get-help about_signig" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
