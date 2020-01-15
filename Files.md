@@ -9,7 +9,7 @@ nexss file add myfile.js --template helloWorld
 nexss file add myfile.js --template c:\templates\template1.js 
 ```
 
-## Templates - Languages configuration
+## File Templates - Languages configuration
 
 Languages configuration are in the **c:/Users/\<yourusername\>/.nexss/languages/**
 
