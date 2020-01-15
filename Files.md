@@ -1,7 +1,8 @@
 ```sh
 nexss file list # list files for actual project (the same as nexss f l)
 nexss file add # add file with selection
-nexss file add myfile.js --template notdefault.js
+nexss file add myfile.js --template helloWorld # Languages related don't have extensions..
+nexss file add myfile.js --template c:\templates\template1.js # Absolute paths needs to have extension.
 ```
 Sometimes template file needs extra libraries or files or commands to run. You can do this by creating the file (as example below) and specify:
 - **files**: _Array_ ["folder/file","file.ext"] - files to copy
