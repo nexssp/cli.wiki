@@ -1,5 +1,7 @@
 Nexss PROGRAMMER allow to use sequences to have multiple files section. Eg
 
+Nexss Programmer 2.1 will allow to edit sequences from command line, now sequences in the _nexss.yml needs to be edited manually. 
+
 `nexss start --seq=myseq1`
 
 ```yml
