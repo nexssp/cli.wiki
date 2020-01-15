@@ -1,5 +1,6 @@
 - [Home](https://github.com/nexssp/cli/wiki)
 - Getting Started
+  - [Overview](Concept-Overview)
   - [Quick Start](Quick-Start)
   - [Manual Installation](Manual-Installation)
   - [Exe Installer](Exe-Installer)
@@ -8,7 +9,6 @@
   - [Tutorials](Tutorials)
   - [Multiple OSes](Multiple-OSes)
 - Nexss Programmer Parts
-  - [Overview](Concept-Overview)
   - [Files](Files)
   - [Sequences](Sequences)
   - [New Projects](Projects)
