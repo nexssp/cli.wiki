@@ -1,3 +1,11 @@
+Languages configuration are in the **c:/Users/\<yourusername\>/.nexss/languages/**
+
+They are downloaded on demand so if you add new file `nexss file add my.[extension]` and language is not installed it will download language implementation from Nexss Programmer Online Repository and display available templates.
+
+Templates for each language are located: **c:/Users/\<yourusername\>/.nexss/languages/<language>/templates**.
+
+Each template may need extra operations, files and this can be configured per template. More about [Templates Extra Configuration](https://github.com/nexssp/cli/wiki/Files#file-templates---languages-configuration)
+
 ## Installing Packages (languages related)
 
 You don't need to know the language packagemanager to install for example json package. Just do `nexss php search json` and it will display all json related packages. And then to install `nexss php install [package name]`
