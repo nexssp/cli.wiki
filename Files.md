@@ -28,7 +28,7 @@ const config = {
 
 module.exports = config;
 ```
-You also can use conditions on the commands (example of Elixir language):
+You also can use conditions like below: (example of **Elixir** language):
 
 ```js
 const config = {
