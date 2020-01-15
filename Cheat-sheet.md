@@ -1,7 +1,8 @@
 ## Files
 
 ```sh
-# No Project
+# Without Nexss Programmer Project
+nexss file # displays help for file and available commands
 nexss file add randomfile.js #should show templates select helloWorld
 nexss file add randomfile.js #this should show that file exists
 nexss file add randomfile.js --template=x # also already exists
@@ -9,6 +10,11 @@ nexss file delete randomfile.js # Should  see You are not in the Nexss Programme
 rm randomfile.js # file is removed.
 nexss file add randomfile.js --template=helloWorld # Adds new file from template HelloWorld
 nexss randomfile.js # run file: Json should contain "NodeJSOutput":"Hello from NodeJS!
+
+#With Nexss Programmer Project
+nexss project new MyProject #should display among others 'Project 'MyProject' is ready'
+cd MyProject
+nexss file add my
 ```
 
 ```sh
