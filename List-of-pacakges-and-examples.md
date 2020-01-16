@@ -4,6 +4,8 @@ To install all packages dependencies run `nexss pkg init`. It will run specified
 
 ### App/Run
 
+Languages used: **Auto Hot Key (.ahk)**
+
 Runs application. For help run `nexss App help`
 
 #### Examples
@@ -18,7 +20,7 @@ Video Quick Tutorial: [Render in Blender from Nexss Programmer](https://youtu.be
 
 help: `nexss Blender help`
 
-Render results in **Blender** directly from **nexss PROGRAMMER**.
+Render results/data from **nexss PROGRAMMER** directly in **Blender**. Just add `nexss pkg add Blender` to your Nexss Programmer Project and you are ready to go. More here in this video tutorial: [Blender from Nexss Programmer Data](https://youtu.be/1lT_chj4_2Y)
 
 
 
