@@ -254,6 +254,12 @@ nexss Nexss/PackageBrowser
 
 Save data as a text
 
+#### Examples
+
+```sh
+nexss Output/Text --file=myfilename.txt
+```
+
 ## Screen
 
 ### AreaOCR
@@ -263,15 +269,6 @@ link to the repository of : <https://github.com/nexssp/package_screen/tree/maste
 Allows you to select region on screen and convert it to text (OCR).
 
 #### Examples
-
-```sh
-nexss Output/Text --file=myfilename.txt
-```
-
-
-
-
-## Examples
 
 ```sh
 nexss Screen/AreaOCR
@@ -284,14 +281,18 @@ files:
   - name: Screen/Capture #--file=1.png Can be with or without params!
   - name: Input/OCR #--file=1.png
 ```
+### Screen/AreaVideo
 
-## Credits
+<https://github.com/nexssp/package_screen/tree/master/AreaVideo>
 
-Please go to each module for details about technologies used accordingly:
+Allows you to select region on screen and record video.
 
-```sh
-nexss Screen/Capture help
-nexss Input/OCR help
+## Example of Plugin without source inside!
+
+This is example of module which uses only Nexss PROGRAMMER pakcages without extra code.
+
+```yml
+files:
+  - name: Select/Area
+  - name: Screen/VideoRecord
 ```
-
-
