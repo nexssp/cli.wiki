@@ -315,3 +315,37 @@ Example of returned value
 ```json
 {"start":1579196911382,"cwd":"c:\\Users\\mapoart\\.nexss\\packages\\Mouse","debug":true,"_":[],"X1":787,"Y1":433,"X2":1318,"Y2":781}
 ```
+
+## Web
+
+### Web/Output
+
+Different formats of saving Web.
+
+## Examples
+
+```sh
+nexss Web/Output --website=https://nexss.com --file=myfile.pdf # Saves website to pdf
+nexss Web/Output --website=https://marcinpolak.eu --file=myfile.jpg # Saves website to jpg
+```
+
+### Web/Info
+
+![MessageBox](assets/message-box.png?raw=true "This message box appears through PowerShell and pass data to nodeJS!")
+
+![MessageBox](assets/console-table-display-example-nexss.png?raw=true "This message box appears through PowerShell and pass data to nodeJS!")
+
+Nexss System allow to run systems in many languages at once. In this case:
+
+- We use PowerShell script `getWebInfo.ps1` to get the data by the docker and great tool `wappalyzer/cli`.
+- We parse the data by the nodeJS/JavaScript and display it as console.table just to show the docker output from .ps1 file to the NodeJS/JavaScript.
+
+## Packages and technologies used for this demo
+
+- Nexss automation
+- NodeJS/JavaScript
+- wappalyzer/cli
+- ms.js
+- PowerShell Scripting
+- yml/yaml
+
