@@ -167,7 +167,7 @@ nexss Id --fields=cuid # this will only display cuid
 ```
 
 ### Input
-Languages: **NodeJS (.js)** and **Python(.py)**
+Languages: **NodeJS (.js)** and **Python(.py)**  
 Technologies:
 - <https://github.com/madmaze/pytesseract>
 - <https://github.com/python-pillow/Pillow>
@@ -179,5 +179,29 @@ Convert Image to Text.
 
 nexss Screen/Capture --file=1.png # We capture the screenshot of mouse selection.
 nexss Input/OCR --file=1.png # Convert to text
+```
+
+## Keyboard
+
+Handling keyboard
+
+### Examples
+
+```sh
+nexss Keyboard --type="ls -la"  # writes ls -la
+nexss Keyboard --type="#s" # WIN + s
+nexss Keyboard --type="#d" # WIN + d / Show Desktop
+nexss Keyboard --type="#b" # WIN + b / Show Taskbar
+nexss Keyboard --type="color 03" --enter # hit enter after type
+```
+
+#### Special Keys
+Windows - Auto Hotkey: [More Special Keys](https://www.autohotkey.com/docs/KeyList.htm#keyboard)
+
+```ahk
+! = ALT
++ = SHIFT
+^ = CTRL
+# = WIN
 ```
 
