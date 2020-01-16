@@ -1,6 +1,6 @@
 To install all packages dependencies run `nexss pkg init`. It will run specified `init` command in the package/Nexss Programmer Project.
 
-## App2
+## App
 
 ### App/Run
 
@@ -48,3 +48,49 @@ nexss pkg add Blender --copyPackage --saveNexss --forceNexss
 # Now you can adjust the copied code to your needs.
 
 ```
+
+## Clipboard
+
+`nexss Clipboard`
+`nexss Clipboard help`
+
+Languages used: **NodeJS (.js)** (+installed <https://github.com/sindresorhus/clipboardy>) OR Second example **Auto Hot Key (.ahk)**
+
+```sh
+nexss Clipboard # displays clipboard data
+nexss Clipboard --write="This is cache long story"
+nexss Clipboard --fields="cwd"
+nexss Clipboard --fields="firstname,lastname"
+
+## TODO: Clipboard multiple: see below
+
+nexss Clipboard --push="Multiple Clipboard"
+nexss Clipboard --list # displays list with unique ids
+nexss Clipboard --delete uniqueId # removes item from Clipboards list
+
+```
+
+## Convert
+
+### Convert/VideoToGif
+
+Convert Video file to animated gif
+
+Languages used: **Node JS (.js) and Python (.py)**
+
+Technologies used:  
+**MoviePy** <https://zulko.github.io/moviepy/>
+
+## Examples
+
+```sh
+nexss Convert/VideoToGif --file=myfile.mp4
+nexss Convert/VideoToGif --file="Diving - 347.mp4" --fps=1
+```
+
+## Data
+
+There are at least 2 ways of modifying data in Nexss Programmer.
+
+- You can **modify data in each program** (any languag you like) by changing/modify files
+- You can use this package **Data** which make operations on _Nexss Programmer data_ which is default **JSON** passed between modules.
