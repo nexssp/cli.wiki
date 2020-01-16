@@ -14,11 +14,13 @@ nexss App/Run --app="explorer" # Opens Explorer
 ```
 
 ## Blender
+Video Quick Tutorial: [Render in Blender from Nexss Programmer](https://youtu.be/1lT_chj4_2Y)
+
 help: `nexss Blender help`
 
 Render results in **Blender** directly from **nexss PROGRAMMER**.
 
-[Render in Blender from Nexss Programmer](https://youtu.be/1lT_chj4_2Y)
+
 
 ### Parameters
 
