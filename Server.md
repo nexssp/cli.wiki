@@ -7,6 +7,7 @@ nexss start --server # this will start the server
 
 examples of urls:
 `http://localhost:8080/mysequence1` # this will run sequence **mysequence1**
+more about: [sequences](Sequences)
 
 Change configuration (_nexss.yml) for the server. Below will share through local network so you can cooperate.
 You don't need to pass these parameters to start the server. Default server settings is host: **127.0.0.1:8080**
