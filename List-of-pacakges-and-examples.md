@@ -32,7 +32,7 @@ Render results in **Blender** directly from **nexss PROGRAMMER**.
 - colorMode [‘BW’, ‘RGB’, ‘RGBA’]
 - compression (0-100)
 
-This needs to specified compiler part eg:
+This needs to specified compiler part (but when you use to copy and modify package for your needs --copyPackage it is already done there. You don't need to do it) eg:
 ```yml
 files:
   - name: src/yourScript.py
