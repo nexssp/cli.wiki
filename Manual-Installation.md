@@ -6,7 +6,7 @@ Please install [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/) fir
 ## FIRST TIME USERS Please run below command first!!
 Run this command first: `Set-ExecutionPolicy RemoteSigned -scope CurrentUser`
 
-**notice:** if you have an issue like: "execution of this script is disabled" OR "get-help about_signig" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
+**notice:** if you have an issue like: "_**execution of this script is disabled**_" OR "_**get-help about_signig**_" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
 
 ```sh
 # You need to be in the directory with write permission.
