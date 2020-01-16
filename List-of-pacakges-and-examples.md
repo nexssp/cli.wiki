@@ -1,6 +1,6 @@
 To install all packages dependencies run `nexss pkg init`. It will run specified `init` command in the package/Nexss Programmer Project.
 
-## App
+## App2
 
 ### App/Run
 
@@ -16,13 +16,12 @@ nexss App/Run --app="explorer" # Opens Explorer
 ```
 
 ## Blender
+
 Video Quick Tutorial: [Render in Blender from Nexss Programmer](https://youtu.be/1lT_chj4_2Y)
 
 help: `nexss Blender help`
 
 Render results/data from **nexss PROGRAMMER** directly in **Blender**. Just add `nexss pkg add Blender` to your Nexss Programmer Project and you are ready to go. More here in this video tutorial: [Blender from Nexss Programmer Data](https://youtu.be/1lT_chj4_2Y)
-
-
 
 ### Parameters
 
@@ -35,6 +34,7 @@ Render results/data from **nexss PROGRAMMER** directly in **Blender**. Just add 
 - compression (0-100)
 
 This needs to specified compiler part (but when you use to copy and modify package for your needs --copyPackage it is already done there. You don't need to do it) eg:
+
 ```yml
 files:
   - name: src/yourScript.py
