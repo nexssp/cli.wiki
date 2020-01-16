@@ -185,6 +185,8 @@ nexss Input/OCR --file=1.png # Convert to text
 
 Handling keyboard
 
+Languages used: **Auto Hot Key (.ahk)**
+
 ### Examples
 
 ```sh
@@ -204,4 +206,47 @@ Windows - Auto Hotkey: [More Special Keys](https://www.autohotkey.com/docs/KeyLi
 ^ = CTRL
 # = WIN
 ```
+
+## Mouse
+
+## Mouse/Click
+Click mouse button depends on configuration. See below examples.
+
+## Examples
+
+```sh
+nexss Mouse/Click # Click left
+nexss Mouse/Click --double # Double click
+nexss Mouse/Click ==button=Right --double # Click Right double
+nexss Mouse/Click ==button=Middle # clic middle mouse button
+```
+
+## Mouse/Move
+
+Moves mouse cursor to the position x,y.
+
+```sh
+nexss Mouse/Move --x=10 --y=200
+```
+
+## Mouse/MoveToImage
+
+Moves mouse cursor to the image located on the screen.
+
+```sh
+nexss Mouse/MoveToImage --image=myfile.png
+```
+
+## Nexss
+
+Package browser including searching and graph.
+
+![Package Browser for Nexss PROGRAMMER 2.0](wiki/packageBrowser_nexssPorgrammer20.png)
+
+## Examples
+
+```sh
+nexss Nexss/PackageBrowser
+```
+
 
