@@ -151,3 +151,18 @@ Show the fields.
 ```sh
 nexss Data/Show --showFields=cwd # Will only display cwd field as result (everything else is deleted.)
 ```
+
+## Id
+
+Generates unique id
+
+Languages: **NodeJS (.js)**
+Technologies: <https://github.com/ericelliott/cuid>
+
+## Example
+
+```sh
+nexss Id
+nexss Id --fields=cuid # this will only display cuid
+```
+
