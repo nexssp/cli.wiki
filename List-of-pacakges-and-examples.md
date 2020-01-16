@@ -296,3 +296,22 @@ files:
   - name: Select/Area
   - name: Screen/VideoRecord
 ```
+
+### Select/Area
+
+Gives selection cross for select the area on desktop. Returns X1,Y1,X2,Y2
+
+#### Credits
+
+;~ This module is based on the script which has been found on AutoIt Forum
+;~ https://www.autoitscript.com/forum/topic/95920-solved-selecting-a-rectangle-to-screencapture/
+
+#### Examples
+
+```sh
+nexss Select/Area # This will return X1,Y1,X2,Y2 of selected area
+```
+Example of returned value
+```json
+{"start":1579196911382,"cwd":"c:\\Users\\mapoart\\.nexss\\packages\\Mouse","debug":true,"_":[],"X1":787,"Y1":433,"X2":1318,"Y2":781}
+```
