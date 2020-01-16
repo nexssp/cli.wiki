@@ -1,6 +1,8 @@
-To see packages available:
-nexss pkg list
-nexss Nexss help
+To see packages available: `nexss pkg list`. To see help for individual Package nexss Nexss help..
+
+Please Keep in Mind: _Packages are just Nexss Programmer Projects_ which are located in the **.nexss/packages/** folder and if you run for example `nexss App/Run` it will search for **./nexss/packages/App/Run** folder for **_nexss.yml** and run this project..
+
+[List of all Nexss Programmer predefined packages](List-of-pacakges-and-examples)
 
 ## Packages Commands Examples
 
