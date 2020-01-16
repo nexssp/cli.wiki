@@ -94,3 +94,60 @@ There are at least 2 ways of modifying data in Nexss Programmer.
 
 - You can **modify data in each program** (any languag you like) by changing/modify files
 - You can use this package **Data** which make operations on _Nexss Programmer data_ which is default **JSON** passed between modules.
+
+### Data/Concat
+
+Concatenate data in the sequence (You can also not use this module and make it manually in any language)
+
+#### Examples
+
+```sh
+nexss Data/Concat --concatFields=cwd,debug # this will return string
+nexss Data/Concat --concatFields=cwd,debug --concatArray # this will return array in field concatResult
+nexss Data/Concat --concatFields=cwd,debug --concatArray --concatResultField=myFieldName # custom result fieldname 'myFieldName'
+nexss Data/Concat --concatFields=cwd,debug --concatSeparator=EOL # will produce everyvalue on new line
+```
+
+### Data / Delete
+
+Deletes the fields from data flow.
+
+#### Examples
+
+```sh
+nexss Data/Delete --deleteFields=cwd,myfield # make sure cwd and myfield do not exist.
+nexss Data/Delete --deleteFields=debug,_
+```
+
+### Data/Pretty
+
+Show the data in nice way.
+
+#### Examples
+
+```sh
+nexss Data/Show --showFields=cwd # Will only display cwd field as result (everything else is deleted.)
+nexss Data/Pretty --prettyFields=cwd,x --debug=0 # without --debug=0 will show error as x does not exist
+```
+
+### Data/Rename
+
+Rename data from field to another. Very Handy incase parameters do not match.
+
+#### Examples
+
+```sh
+# rename cwd->y and myfield=>result
+nexss Data/Rename --renameFrom=cwd,myfield --renameTo=y,result
+nexss Data/Rename --renameFrom=Y --renameTo=X
+```
+
+### Data/Show
+
+Show the fields.
+
+#### Examples
+
+```sh
+nexss Data/Show --showFields=cwd # Will only display cwd field as result (everything else is deleted.)
+```
