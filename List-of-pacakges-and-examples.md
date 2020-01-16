@@ -152,17 +152,32 @@ Show the fields.
 nexss Data/Show --showFields=cwd # Will only display cwd field as result (everything else is deleted.)
 ```
 
-## Id
+### Id
 
 Generates unique id
 
-Languages: **NodeJS (.js)**
+Languages: **NodeJS (.js)**  
 Technologies: <https://github.com/ericelliott/cuid>
 
-## Example
+#### Example
 
 ```sh
 nexss Id
 nexss Id --fields=cuid # this will only display cuid
+```
+
+### Input
+Languages: **NodeJS (.js)** and **Python(.py)**
+Technologies:
+- <https://github.com/madmaze/pytesseract>
+- <https://github.com/python-pillow/Pillow>
+
+Convert Image to Text.
+
+```sh
+# First we need to capture screen region and save it as 1.png
+
+nexss Screen/Capture --file=1.png # We capture the screenshot of mouse selection.
+nexss Input/OCR --file=1.png # Convert to text
 ```
 
