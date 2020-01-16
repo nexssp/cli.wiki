@@ -241,12 +241,24 @@ nexss Mouse/MoveToImage --image=myfile.png
 
 Package browser including searching and graph.
 
-![Package Browser for Nexss PROGRAMMER 2.0](wiki/packageBrowser_nexssPorgrammer20.png)
+![Package Browser for Nexss PROGRAMMER 2.0](https://github.com/nexssp/cli/raw/master/wiki/packageBrowser_nexssPorgrammer20.png)
 
-## Examples
+### Examples
 
 ```sh
 nexss Nexss/PackageBrowser
 ```
+## Output
+
+### Output/Text - Nexss PROGRAMMER 2.0
+
+Save data as a text
+
+#### Examples
+
+```sh
+nexss Output/Text --file=myfilename.txt
+```
+
 
 
