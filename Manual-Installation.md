@@ -1,14 +1,13 @@
-Please install [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/) first.
+**!!! Important - For Windows 7 or Windows 8.1** Users Please go to this page first: [Nexss Programmer on Windows 7 and 8.1](Windows-7-or-8.md)
 
-**WINDOWS USERS:** Nexss Programmer is using Scoop for installing language related compilers, builders etc. If you have issues with older system(s) please use **Powershell** with Powershell Core and .NET Framework 4.5. More inforamtion please see:
-[Scoop Website](https://scoop.sh/) or [Scoop Quick Start](https://github.com/lukesampson/scoop/wiki/Quick-Start)
-
-## FIRST TIME USERS Please run below command first!!
-Run this command first: `Set-ExecutionPolicy RemoteSigned -scope CurrentUser`
-
-**notice:** if you have an issue like: "_**execution of this script is disabled**_" OR "_**get-help about_signig**_" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
+Nexss Programmer runs from **[Powershell](https://docs.microsoft.com/en-us/powershell/)**:
+Open **POWERSHELL (at least 5)** and run commands:
 
 ```sh
+# This is needed to get the Scoop working
+# more here: https://scoop.sh/
+Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+
 # You need to be in the directory with write permission.
 # for example: Your home directory **c:\Users\YourNickname\**)
 git clone --recurse-submodules https://github.com/nexssp/cli.git
