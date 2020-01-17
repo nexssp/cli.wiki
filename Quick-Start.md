@@ -4,6 +4,8 @@ Download and run Installation script:
 
 <a id="raw-url" href="https://raw.githubusercontent.com/nexssp/cli/master/install/installNexssProgrammer.ps1">Download installation script for Nexss Programmer</a>
 
+**Important note:** After downloading ps1 file you may need to _**right click on the file, go to properties**_ and **tick unblock** as Windows block files from other computers for security Reasons. Or download second file below and run it.
+
 ## Batch (.bat)
 
 Download file above to the same folder as this one: <a id="raw-url" href="https://raw.githubusercontent.com/nexssp/cli/master/install/installNexssProgrammer.bat">Download installation script for Nexss Programmer</a> and run .bat file.
