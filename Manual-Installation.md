@@ -1,4 +1,4 @@
-**!!! Important - For Windows 7 or Windows 8.1** Users Please go to this page first: [Nexss Programmer on Windows 7 and 8.1](Windows-7-or-8.md)
+**!!! Important - For Windows 7 or Windows 8.1** Users Please go to this page first: [Nexss Programmer on Windows 7 and 8.1](Windows-7-or-8)
 
 Nexss Programmer runs from **[Powershell](https://docs.microsoft.com/en-us/powershell/)**:
 Open **POWERSHELL (at least 5)** and run commands:
