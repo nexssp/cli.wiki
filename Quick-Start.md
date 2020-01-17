@@ -1,6 +1,6 @@
 # This functionality doesn't work yet. Please go to manual installation
 
-Important for **Windows 7** and **Windows 8.1** Users - Go to this page first: [Windows-7-or-8.md](Windows-7-or-8.md)
+Important for **Windows 7** and **Windows 8.1** Users - Go to this page first: [Windows-7-or-8](Windows-7-or-8)
 
 [Manual Installation](Manual-Installation)
 
