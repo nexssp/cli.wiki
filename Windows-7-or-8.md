@@ -31,14 +31,4 @@ Windows 8.1 - [Win 8.1 .NET Framework 4.8](https://go.microsoft.com/fwlink/?link
 
 WMF 5.1: [More information on Install and Configure WMF 5.1](https://docs.microsoft.com/en-gb/powershell/scripting/wmf/setup/install-configure?view=powershell-7)
 
-### Scoop
-
-After you got at least Powershell 5 working please run commands:
-
-```ps1
-Set-ExecutionPolicy RemoteSigned -scope CurrentUser # Enable Powershell
-iwr -useb get.scoop.sh | iex # Installs Scoop Package Manager
-scoop install nodejs-lts git
-```
-
 Now you are ready to install Nexss Programmer. Please go to [Quick Start](Quick-Start)
