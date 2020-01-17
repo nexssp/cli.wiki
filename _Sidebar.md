@@ -3,7 +3,6 @@
   - [Overview](Concept-Overview)
   - [Quick Start](Quick-Start)
   - [Manual Installation](Manual-Installation)
-  - [First Run](Compile-program-in-any-language)
   - [Cheat sheet](Cheat-sheet)
   - [Tutorials](Tutorials)
   - [Multiple OSes](Multiple-OSes)
