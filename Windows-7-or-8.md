@@ -3,7 +3,6 @@
 ### Windows 7 Important note
 
 **"After January 14, 2020, PCs running Windows 7 no longer receive security updates. Therefore, it's important that you upgrade to a modern operating system such as Windows 10, which can provide the latest security updates to help keep you and your data safer. "**
-
 **Windows 7** support ended by [Microsoft](https://support.microsoft.com/en-us/help/4057281/windows-7-support-ended-on-january-14-2020) on _**January 14, 2020**_. Please read more here on Microsoft Website: [Windows 7 End Support - Jan 14, 2020](https://support.microsoft.com/en-us/help/4057281/windows-7-support-ended-on-january-14-2020)
 
 To make work Nexss Programmer on Windows 7 or 8.1 you need to install manualy **[Powershell](https://docs.microsoft.com/en-us/powershell/)** and **[Scoop](https://scoop.sh/)**.
