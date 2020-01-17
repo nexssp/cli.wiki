@@ -1,10 +1,13 @@
-# This functionality doesn't work yet. Please go to manual installation
+Download and run Installation script:
 
-Important for **Windows 7** and **Windows 8.1** Users - Go to this page first: [Windows-7-or-8](Windows-7-or-8)
+## Powershell (.ps1)
 
-[Manual Installation](Manual-Installation)
+<a id="raw-url" href="https://raw.githubusercontent.com/nexssp/cli/master/install/installNexssProgrammer.ps1">Download installation script for Nexss Programmer</a>
 
-You can install nexss by npm command
-`npm i nexss`
+## Batch (.bat)
 
-or for global `npm i -g nexss`
+Download file above to the same folder as this one: <a id="raw-url" href="https://raw.githubusercontent.com/nexssp/cli/master/install/installNexssProgrammer.bat">Download installation script for Nexss Programmer</a> and run .bat file.
+
+If you are experiencing any issues please go to the [Manual Installation](https://github.com/nexssp/cli/wiki/Manual-Installation) section.
+
+If you need Powershell latest stable version : [Powershell](https://github.com/PowerShell/PowerShell/releases/tag/v6.2.3) 
