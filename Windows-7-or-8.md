@@ -42,4 +42,4 @@ iwr -useb get.scoop.sh | iex # Installs Scoop Package Manager
 scoop install nodejs-lts git
 ```
 
-Now you are ready to install Nexss Programmer. Please go to [Quick Start](Quick-Start.md)
+Now you are ready to install Nexss Programmer. Please go to [Quick Start](Quick-Start)
