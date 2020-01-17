@@ -7,6 +7,11 @@ Open **POWERSHELL (at least 5)** and run commands:
 # This is needed to get the Scoop working
 # more here: https://scoop.sh/
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+# Install Scoop
+iwr -useb get.scoop.sh | iex # Installs Scoop Package Manager
+
+# Install NodeJS (Long Term Support) and git
+scoop install nodejs-lts git
 
 # You need to be in the directory with write permission.
 # for example: Your home directory **c:\Users\YourNickname\**)
