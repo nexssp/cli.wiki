@@ -19,8 +19,8 @@ keep exactly the same indentation for **host** and **port**
 server:
   host: 0.0.0.0
   port: 8888
-  key: "./key.pem" # optional but must exist
-  cert: "./cert.pem" # optional but must exist
+  key: "./key.pem" # optional but key.pem file must exist
+  cert: "./cert.pem" # optional but cert.pem file must exist
 ```
 Server serve the nexss results from sequences or just from the project, but also reads files:
 
