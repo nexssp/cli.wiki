@@ -2,7 +2,8 @@ Nexss Programmer allows you to **share your work and cooperate** with other coll
 
 ```sh
 nexss start --server # this will start the server 
-nexss myfile.jl --server # this will serve the result of myfile.jl to the network
+nexss myfile.jl --server # this will serve the result of myfile.jl to the network so you can open browser and see results http://localhost:8080/
+
 # Default configuration is localhost:8080, but you will see this on the console
 ```
 
