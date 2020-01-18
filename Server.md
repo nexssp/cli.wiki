@@ -1,7 +1,8 @@
-Nexss Programmer allows you to **share your work and cooperate** with other colleagues, friends etc.
+Nexss Programmer allows you to **share your work and cooperate** with other colleagues, friends etc. so others can see your issues immediately through network.
 
 ```sh
 nexss start --server # this will start the server 
+nexss myfile.jl --server # this will serve the result of myfile.jl to the network
 # Default configuration is localhost:8080, but you will see this on the console
 ```
 
