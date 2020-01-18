@@ -27,6 +27,8 @@ Programmer Documentation
     </a>
 </p>
 
+Nexss Programmer is much faster now. Supports cache. If you would like to recreate caches (languages, config) please run with --nocache command eg. `Nexss Id --nocache`
+
 Supported languages:
 
 Auto Hot Key, AutoIt, Bash, C, C++, C#, Elixir, Erlang, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
