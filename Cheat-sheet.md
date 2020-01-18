@@ -1,8 +1,14 @@
+## Global
+
+```sh
+nexss --version # eg. 2.0.6
+```
+
 ## Files
 
 ```sh
 # Without Nexss Programmer Project
-nexss --version # eg. 2.0.6
+
 nexss file # displays help for file and available commands
 nexss file add randomfile.js #should show templates select helloWorld
 nexss file add randomfile.js #this should show that file exists
