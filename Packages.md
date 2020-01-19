@@ -23,6 +23,11 @@ nexss Mouse/MoveToImage --image=1
 nexss Nexss/PackageBrowser
 nexss Select/Area # After selecting area returns selection coordinates X1,Y1,X2,Y2
 nexss Screen/Capture --file=123123.png # OR as below PIPE
+
+```
+Below doesn't work as there is an issue with npm-link and powershell as not passing stdin..
+```ps1
+# This does not work yet.
 echo '{"file":"myfile.jpg"}' | nexss Mouse/MoveToImage # Powershell echo json
 echo {"file":"myfile.jpg"} | nexss Mouse/MoveToImage # Batch version
 ```
