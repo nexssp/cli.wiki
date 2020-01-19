@@ -27,7 +27,7 @@ nexss Screen/Capture --file=123123.png # OR as below PIPE
 ```
 Below doesn't work as there is an issue with npm-link and powershell as not passing stdin..
 ```ps1
-# This does not work yet.
+# This does not work yet as there is an issue with npm-link and powershell as not passing stdin..
 echo '{"file":"myfile.jpg"}' | nexss Mouse/MoveToImage # Powershell echo json
 echo {"file":"myfile.jpg"} | nexss Mouse/MoveToImage # Batch version
 ```
