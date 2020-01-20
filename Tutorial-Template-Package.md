@@ -9,3 +9,7 @@ Add any file from implemented langauges:
 ## Using Template Package
 ..to display help
 `nexss Template help` 
+Display available templates (From Package Template)
+`nexss Template --listTemplates`
+Copy folder from 
+`nexss Template --copyTemplate=page.twig`
