@@ -1,3 +1,10 @@
+## Parameters
+
+```sh
+# parameters with not alphanumeric characters like ,(comma) needs to be surrounded by " or '
+nexss Data/Concat --concatFields="cwd,debug" 
+```
+
 ## Global
 
 ```sh
