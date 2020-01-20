@@ -45,4 +45,5 @@ Below image shows concept of sequences by passing file by file (JSON). Data is p
 nexss Nexss/PackageBrowser
 ```
 
-![Nexss Programmer Sequence](https://github.com/nexssp/cli/blob/master/wiki/packageBrowser_nexssPorgrammer20.png)
+![Nexss Programmer Sequence](https://user-images.githubusercontent.com/53263666/72731563-3d6d6700-3b94-11ea-9e1a-fc9168bcb9b3.png)
+
