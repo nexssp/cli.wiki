@@ -1,6 +1,7 @@
 List of all available languages: [Nexss Programmer's Programming Languages List](Nexss-Programmer-Programming-Languages)
 
 Languages configuration are in the **c:/Users/\<yourusername\>/.nexss/languages/**
+To see exact path for configuration for particular language write: `nexss php info` OR `nexss php config` (nexss [extension] info|config)
 
 They are downloaded on demand so if you add new file `nexss file add my.[extension]` and language is not installed it will download language implementation from Nexss Programmer Online Repository and display available templates.
 
