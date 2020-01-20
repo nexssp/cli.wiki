@@ -3,5 +3,6 @@ Create new Nexss Programmer Project:
 change to the project folder:  
 `cd myproject`  
 Add any file from implemented langauges:  
-`nexss file add helloWolrd --template=helloWorld`  
-..to be continued  
+`nexss file add helloWorld.js --template=helloWorld`  
+..to display help
+`nexss Template help` 
