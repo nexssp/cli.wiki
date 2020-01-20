@@ -1,6 +1,6 @@
 ## Text Tutorials
 
-under construction..
+[Using Template Package](Tutorial-Template-Package)
 
 ## Video Tutorials (WIP)
 
