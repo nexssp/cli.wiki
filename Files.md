@@ -2,7 +2,7 @@
 nexss file list # list files for actual project (the same as nexss f l)
 nexss file add # add file with selection
 
-# Languages related don't have extensions:
+# Predefined templates (which appears on the list) are passed without extension:
 nexss file add myfile.js --template helloWorld 
 
 # Absolute paths needs to have extension:
