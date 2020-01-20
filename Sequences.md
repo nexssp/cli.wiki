@@ -17,3 +17,6 @@ sequences:
   www:
     - name: src/serverWWW.rs
 ```
+## Example which diplay bigger sequence
+
+![packageBrowser_nexssPorgrammer20](https://user-images.githubusercontent.com/53263666/72731563-3d6d6700-3b94-11ea-9e1a-fc9168bcb9b3.png)
