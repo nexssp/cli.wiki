@@ -14,6 +14,8 @@ nexss myprogram.java # The same just for java
 
 Nexss Programmer allows you to configure solutions for the languages, so when error appears solution is automatically displayed with the error so you can fix it immediatelly.
 
+![nexssProgrammer-errorSolutionExample](https://user-images.githubusercontent.com/53263666/72731826-bff62680-3b94-11ea-8113-568a56eea9c1.png)
+
 more here: [Nexss Programmer - Errors Solutions](Errors-Solutions)
 
 ## Use Predefined Templates
