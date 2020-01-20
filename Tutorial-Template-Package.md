@@ -12,7 +12,7 @@ Add any file from implemented langauges:
 Display available templates (From Package Template)  
 `nexss Template --listTemplates`  
 Copy folder from   
-`nexss Template --copyTemplate=page.twig`  - Now you can edit the template in your favorite editor.
+`nexss Template --copyTemplate=page.twig`  - Now you can edit the template in your favorite editor.(src/views/page.twig)  
 Test template
 `nexss Template --template=src/views/page.twig`  
 
