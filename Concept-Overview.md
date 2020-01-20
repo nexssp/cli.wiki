@@ -21,7 +21,8 @@ more here: [Nexss Programmer - Errors Solutions](Errors-Solutions)
 ```sh
 nexss file add myprogram.js
 ```
-![Nexss Programmer Template Select](https://github.com/nexssp/cli/blob/master/wiki/nexssProgrammer-SelectTemplateExampleCLI.png)
+![Nexss Programmer Select Template](https://user-images.githubusercontent.com/53263666/72731382-ebc4dc80-3b93-11ea-9d84-5ee136ab2e33.png)
+
 
 more about: [Files](Files)
 
