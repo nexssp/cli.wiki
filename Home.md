@@ -32,7 +32,7 @@ Nexss Programmer is much faster now. Supports cache. If you would like to recrea
 
 [Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages)
 
-Auto Hot Key, AutoIt, Bash, C, C++, C#, Elixir, Erlang, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
+Auto Hot Key, AutoIt, Bash, C, C++, C#, Dart, Elixir, Erlang, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
 
 For installing the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
 
