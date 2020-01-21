@@ -40,6 +40,9 @@ nexss pkg add Mouse/Move --x=1 --y=1 --saveNexss # this add move mouse to the po
 # when we start the project, mouse move will be at the second position (keep in mind that you can pass 
 data through the packages and files so all data created in the file file1.js will be available in the package Mouse/Move)
 # you can edit packages by copying them local using --CopyPackage more: nexss pkg help
+# next you can add another file let say perl:
+nexss file add my.pl # this will be run after mouse move
+nexss . # start project again
 ```
 
 ```sh
