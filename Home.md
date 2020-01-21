@@ -36,8 +36,6 @@ Auto Hot Key, AutoIt, Bash, C, C++, C#, Dart, Elixir, Erlang, Go, Haskell, Haxe,
 
 For installing the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
 
-![Nexss Programmer - The innovative tool for programmers - programming tool](https://user-images.githubusercontent.com/53263666/72731979-08addf80-3b95-11ea-8c59-772ad0bce2e4.jpg)
-
 ## Soon Nexss Programmer 2.1 with GUI!
 
 ![nexssProgrammerGUI](https://user-images.githubusercontent.com/53263666/72731842-c97f8e80-3b94-11ea-954a-23b541aa3ff7.png)
