@@ -9,6 +9,23 @@ Templates for each language are located: **c:/Users/\<yourusername\>/.nexss/lang
 
 Each template may need extra operations, files and this can be configured per template. More about [Templates Extra Configuration](https://github.com/nexssp/cli/wiki/Files#file-templates---languages-configuration)
 
+## Set default compiler, builder or package manager
+
+```sh
+nexss lua default compiler # Shows the list of available compilers
+nexss lua default compiler lua54 # sets compiler to lua 5.4, 
+# note: you must pass correct compiler name.
+```
+
+## Set compiler per project
+You can also specify custom blender name per project
+```yml
+files:
+  - name: src/nexssBlender.py
+    compiler: blender src/nexsstest.blend --background
+```
+
+
 ## Installing Packages (languages related)
 
 You don't need to know the language packagemanager to install for example json package. Just do `nexss php search json` and it will display all json related packages. And then to install `nexss php install [package name]`
