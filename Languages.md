@@ -18,7 +18,7 @@ nexss lua default compiler lua54 # sets compiler to lua 5.4,
 ```
 
 ## Set compiler per project
-You can also specify custom blender name per project
+You can also specify custom compiler name per project eg.(selected blender compiler - see all compilers for python `nexss py compilers`)
 ```yml
 files:
   - name: src/nexssBlender.py
