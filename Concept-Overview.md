@@ -18,6 +18,17 @@ Nexss Programmer allows you to configure solutions for the languages, so when er
 
 more here: [Nexss Programmer - Errors Solutions](Errors-Solutions)
 
+## Switch between language compiler versions (Many languages for now has one compiler so please fork and add own ones)
+
+```sh
+nexss lua default compiler lua51 # for lua 5.1
+nexss lua default compiler lua53 # for lua 5.3
+nexss py default compiler python2 # for Python 2
+nexss py default compiler python3 # for Python 3
+nexss py default compiler blender # for Blender
+nexss py default compuler G
+```
+
 ## Use Predefined Templates
 
 ```sh
