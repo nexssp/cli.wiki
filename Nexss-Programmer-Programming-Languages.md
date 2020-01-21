@@ -19,6 +19,7 @@ Programming languages implemented in Nexss Programmer. Updated: 19 January 2020
 | Julia					| jl			  | https://julialang.org				|
 | Kotlin				| kts			  | https://kotlinlang.org				|
 | Lua					| lua			  | https://www.lua.org					|
+| Nim					| nim			  | https://nim-lang.org				|
 | NodeJS				| js			  | https://nodejs.org					|
 | Perl					| pl			  | https://www.perl.org				|
 | PHP					| php			  | https://www.php.net					|
