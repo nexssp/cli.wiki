@@ -13,7 +13,7 @@ Each template may need extra operations, files and this can be configured per te
 
 ```sh
 nexss lua default compiler # Shows the list of available compilers
-nexss lua default compiler lua54 # sets compiler to lua 5.4, 
+nexss lua default compiler lua54 # sets compiler to lua 5.3, 
 # note: you must pass correct compiler name.
 ```
 
