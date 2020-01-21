@@ -13,3 +13,9 @@ Download file above to the same folder as this one: <a id="raw-url" href="https:
 **If for any reasons above does not work for you please go to the [Manual Installation](Manual-Installation) section. Feel free to make an issue on github if you still have problems with it.**
 
 If you need Powershell latest stable version : [Powershell](https://github.com/PowerShell/PowerShell/releases/tag/v6.2.3) 
+
+## Working with Powershell
+
+If you have 2 versions of Powershell installed (5 and 6) you can easy switch between them.
+
+![image](https://user-images.githubusercontent.com/53263666/72800507-d1e4d180-3c47-11ea-904d-182a0101dbf9.png)
