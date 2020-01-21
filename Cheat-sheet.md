@@ -30,7 +30,16 @@ nexss randomfile.js # run file: Json should contain "NodeJSOutput":"Hello from N
 #With Nexss Programmer Project
 nexss project new MyProject #should display among others 'Project 'MyProject' is ready'
 cd MyProject
-nexss file add my
+nexss file add file1.js # should display file src/file1.js has been created
+nexss project info # should display information about project
+![image](https://user-images.githubusercontent.com/53263666/72833394-0d52c080-3c87-11ea-99fb-63f4bde0564b.png)
+nexss . #run the whole project, now there is one file 
+cd .. # go to previous folder
+nexss MyProject  # nexss allow also run project by specyfying the folder and run the project inside
+nexss pkg add Mouse/Move --x=1 --y=1 --saveNexss # this add move mouse to the position of 1x1 so left top corner 
+# when we start the project, mouse move will be at the second position (keep in mind that you can pass 
+data through the packages and files so all data created in the file file1.js will be available in the package Mouse/Move)
+# you can edit packages by copying them local using --CopyPackage more: nexss pkg help
 ```
 
 ```sh
