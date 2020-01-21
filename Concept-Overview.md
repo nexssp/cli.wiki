@@ -18,8 +18,9 @@ Nexss Programmer allows you to configure solutions for the languages, so when er
 
 more here: [Nexss Programmer - Errors Solutions](Errors-Solutions)
 
-## Switch between language compiler versions (Many languages for now has one compiler so please fork and add own ones)
+## Switch between language versions
 
+Example:
 ```sh
 nexss lua default compiler lua51 # for lua 5.1
 nexss lua default compiler lua53 # for lua 5.3
