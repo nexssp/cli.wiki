@@ -8,7 +8,7 @@ Programming languages implemented in Nexss Programmer. Updated: 19 January 2020
 | C						| c				  | https://clang.llvm.org				|
 | C++					| cpp, cc 		  | https://isocpp.org					|
 | C#					| cs			  | https://microsoft.com				|	
-| Dart					| dart			  | https://https://dart.dev			|		
+| Dart					| dart			  | https://dart.dev					|		
 | Elixir				| exs		   	  | https://elixir-lang.org				|
 | Erlang				| erl			  | https://www.erlang.org				|
 | Go					| go			  | https://golang.org					|
