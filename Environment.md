@@ -1,0 +1,12 @@
+## Environment Variables
+
+Nexss using environment variables
+
+- **NEXSS_HOME_PATH** - C:\Users\mapoart\\**.nexss**
+- **NEXSS_LANGUAGES_PATH** - C:\Users\mapoart\\.nexss\\**languages**
+- **NEXSS_PACKAGES_PATH** - C:\Users\mapoart\\.nexss\\**packages**
+- **NEXSS_CACHE_PATH** - C:\Users\mapoart\\.nexss\\**cache**
+- **NEXSS_PROCESS_PATH** - C:\Users\mapoart\\.nexss\\**process**
+- **NEXSS_PROJECTS_DB** - C:\Users\mapoart\\.nexss\\**projects.json**
+- **NEXSS_PROJECT_PATH** - current project path, if you are in any folder
+- **NEXSS_PROJECT_CONFIG_PATH** - _nexss.yml config file location. if you are in any folder of the project.
