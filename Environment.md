@@ -2,6 +2,10 @@
 
 Nexss using environment variables
 
+Example:
+
+![image](https://user-images.githubusercontent.com/53263666/72925409-ec57a180-3d52-11ea-8245-ee8361e0c35d.png)
+
 ### Cached 
 These are cached, so you need to --nocache flag to recreate cache.
 - **NEXSS_HOME_PATH** - C:\Users\\\<yourusername>\\**.nexss**
