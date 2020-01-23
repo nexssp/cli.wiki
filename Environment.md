@@ -8,6 +8,7 @@ Example:
 
 ### Cached 
 These are cached, so you need to --nocache flag to recreate cache.
+
 - **NEXSS_HOME_PATH** - C:\Users\\\<yourusername>\\**.nexss**
 - **NEXSS_LANGUAGES_PATH** - C:\Users\\\<yourusername>\\.nexss\\**languages**
 - **NEXSS_PACKAGES_PATH** - C:\Users\\\<yourusername>\\.nexss\\**packages**
@@ -15,7 +16,7 @@ These are cached, so you need to --nocache flag to recreate cache.
 - **NEXSS_PROCESS_PATH** - C:\Users\\\<yourusername>\\.nexss\\**process**
 - **NEXSS_PROJECTS_DB** - C:\Users\\\<yourusername>\\.nexss\\**projects.json**
 - **NEXSS_APPS_PATH** = - C:\Users\\\<yourusername>\\**.nexssApps\\** - Nexss Programmer related apps (when scoop don't have manifest for it) - all apps are keep in one place.
-- **NEXSS_HOME_PATH** - C:\Users\\\<yourusername>\\**.nexssCli\\** - Nexss Programmer source path (main engine)
+- **NEXSS_SRC_PATH** - C:\Users\\\<yourusername>\\**.nexssCli\\** - Nexss Programmer source path (main engine)
 
 ### Not cached
 Only if you are in the Nexss Project. More about projects: [Nexss Programmer Projects](Projects)
