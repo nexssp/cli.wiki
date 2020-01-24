@@ -1,7 +1,7 @@
 Please run this command from **Powershell** (Best is version 6 but also 5 will work):
 
 ```sh
-Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/nexssp/cli/master/install/installNexssProgrammer.ps1')
+Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex
 ```
 
 If you have some issues please run:
