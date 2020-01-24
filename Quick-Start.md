@@ -2,13 +2,7 @@ Please run this command from **Powershell** (Best is version 6 but also 5 will w
 
 ```sh
 Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex
-```
-
-If you have some issues please run:
-
-```sh
-Set-ExecutionPolicy RemoteSigned -scope CurrentUser
-```       
+``` 
 
 If you need Powershell latest stable version : [Powershell](https://github.com/PowerShell/PowerShell/releases/tag/v6.2.3) 
 
