@@ -8,6 +8,8 @@ Programmer Documentation
 ```
 Install from **Powershell**: `Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
 
+If you are having errors about tls/ssl channel please run first:  
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 ---
 
 <p align="center">
