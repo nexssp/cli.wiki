@@ -25,5 +25,5 @@
 - Other
   - [Related Links](Links)
   - [Troubleshooting](Troubleshooting)
-  - [Nexss CLI Development](Nexss CLI Development)
+  - [Nexss CLI Development](Nexss-CLI-Development)
   - [Donate](Donate)
