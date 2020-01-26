@@ -3,7 +3,7 @@ Nexss PROGRAMMER also shows possible solutions to the issue you may come up duri
 ![nexssProgrammer-errorSolutionExample](https://user-images.githubusercontent.com/53263666/72731826-bff62680-3b94-11ea-8113-568a56eea9c1.png)
 
 ### Syntax
-**"error (.*?)":"solution text <found1>"**
+**"error (.*?)":"solution text <found1>"** or if you will not include (.*?) then <found1> won't be replaced.  
 
 Example: "xyz '(.*?)' abc" - this will find eg "xyz '**myerror**' abc" - the \<found1\> will have value **myerror**
 
