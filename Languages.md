@@ -25,6 +25,14 @@ files:
     compiler: blender src/nexsstest.blend --background
 ```
 
+## Get info about language
+
+```sh
+nexss py info --json # basic info
+nexss py info 
+nexss py config --json # full config
+nexss py config
+```
 
 ## Installing Packages (languages related)
 
