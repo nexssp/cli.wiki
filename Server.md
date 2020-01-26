@@ -32,4 +32,9 @@ Server serve the nexss results from sequences or just from the project, but also
 **css**: "text/css",  
 **ico**: "image/x-icon"
 
+## Errors Solutions on the Server
+
+Erros during --server option are displayed colored as html. In red error and in green the solution(s). for example:
+
+![image](https://user-images.githubusercontent.com/53263666/73134881-10113500-403c-11ea-91c9-217351dc8916.png)
 
