@@ -70,10 +70,10 @@ nexss myfile.cpp # and this should give kind of output (below C++):
 #### HelloWorld
 
 More characters to test `nexss myfile.cpp --test` and output will be with a lot of unicode characters:
-```sh
 
-```
+![image](https://user-images.githubusercontent.com/53263666/73164199-be2ae680-40f1-11ea-8a5a-062ed20f3c44.png)
 
+If you are happy with the template copy the `myfile.c` to the c:\\Users\\[yourusername]\\.nexss\\languages\\YourLanguage\\templates\\
 
 
 
