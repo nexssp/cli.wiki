@@ -51,4 +51,31 @@ const config = {
 
 ```
 
+## Writing own Templates - Default and HelloWorld
+
+Nexss Programmer uses JSON as interchange format between languages. There are to main templates which every programming language in the system needs to have: Default and HelloWorld.
+
+- Default - Just passing data and adding extra item in JSON "test" with value of "test"
+- Hello World - Adding field HelloFrom<Language here>: Version of the language
+
+### Development and Test of the Default and Hello World templates
+
+#### Default
+```sh
+# Default
+nexss file add myfile.cpp --t=Default # This creates file from template Default
+nexss myfile.cpp # and this should give kind of output (below C++):
+{"start":1578507572953,"cwd":"C:\\xdata\\1\\1234","debug":true,"_":[],"outputCPP":"Hello from C++ 17!"}
+```
+#### HelloWorld
+
+More characters to test `nexss myfile.cpp --test` and output will be with a lot of unicode characters:
+```sh
+
+```
+
+
+
+
+
 
