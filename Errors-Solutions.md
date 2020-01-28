@@ -12,12 +12,12 @@ Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up du
 
 ```js
 module.exports = {
+  "ModuleNotFoundError:":
+    "nexss py install <module here> OR pip3 install <module here>",
   "ModuleNotFoundError: No module named '(.*?)'":
     "nexss py install <module> OR pip3 install <module>",
   "ModuleNotFoundError: No module named '(?<found1>.*?)'":
-    "nexss py install <found1> OR pip3 install <found1>",
-  "ModuleNotFoundError:":
-    "nexss py install <module here> OR pip3 install <module here>"
+    "nexss py install <found1> OR pip3 install <found1>"
 };
 ```
 
