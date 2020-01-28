@@ -6,7 +6,7 @@ Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up du
 
 - **String** - any string to be matched - {"pattern":"solution"}
 - **Capturing Group** - string + one (\*.?) - when found \<found1\> will be replaced.
-- **Named Groups** - (?\<found1\>.\*?) some string (?\<found2\>.\*?) - more info about named groups [here](https://javascript.info/regexp-groups#named-groups), or example of config: [Java Errors Solutions Example](https://raw.githubusercontent.com/nexssp/language_java/master/nexss.java.errors.js)
+- **Named Groups** - (?\<found1\>.\*?) some string (?\<found2\>.\*?) - more info about named groups [here](https://javascript.info/regexp-groups#named-groups), or example of config: [Java Errors Solutions Example](https://github.com/nexssp/language_java/blob/master/nexss.java.errors.js)
 
 #### Example of 3 different error solutions possible as above
 
