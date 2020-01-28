@@ -33,6 +33,12 @@ nexss py info
 nexss py config --json # full config
 nexss py config
 ```
+## Update, Check status of installed languages
+
+```
+nexss langauges status # will display the status of languages see below:
+```
+![image](https://user-images.githubusercontent.com/53263666/73291115-ddb03500-41ff-11ea-8dbb-018418bf869c.png)
 
 ## Installing Packages (languages related)
 
