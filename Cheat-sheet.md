@@ -89,6 +89,10 @@ nexss js # display all available specific language commands
 nexss js pm # displays package managers available for JavaScript/NodeJS (select your language).
 nexss js compilers # displays compilers
 nexss js errors # displays errors and supports available for particular language
+nexss js default compiler # displays compilers available for the language
+nexss js default compiler node # set the default compiler - it may install and change the current one
+nexss js default compiler unset # unset the default compiler so it will be taken first from the config 
+ 
 ```
 
 # Config (nexss config)
