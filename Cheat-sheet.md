@@ -1,3 +1,15 @@
+## Start Data
+
+Example command: `nexss Id`
+
+By default Nexss Programmer has some data filled in:
+- **start** - timestamp in millisecond
+- **cwd** - Current Working Directory - This is very handy, as many times you will be using different modules where cwd pointing just to the current directory (not module one).
+- **_** - contains array of parameters passed eg `nexss Id param1 param2` will have "_":["param1","param2"]
+
+![image](https://user-images.githubusercontent.com/53263666/73312782-de5dc100-4229-11ea-9e6e-6809b96cb1af.png)
+
+
 ## Parameters
 
 ```sh
