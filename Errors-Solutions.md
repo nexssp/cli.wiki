@@ -8,6 +8,21 @@ Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up du
 - **Capturing Group** - string + one (\*.?) - when found \<found1\> will be replaced.
 - **Named Groups** - (?\<found1\>.\*?) some string (?\<found2\>.\*?) - more info about named groups [here](https://javascript.info/regexp-groups#named-groups), or example of config: [Java Errors Solutions Example](https://raw.githubusercontent.com/nexssp/language_java/master/nexss.java.errors.js)
 
+#### Example of 3 different error solutions possible as above
+
+```js
+module.exports = {
+  "ModuleNotFoundError: No module named '(.*?)'":
+    "nexss py install <module> OR pip3 install <module>",
+  "ModuleNotFoundError: No module named '(?<found1>.*?)'":
+    "nexss py install <found1> OR pip3 install <found1>",
+  "ModuleNotFoundError:":
+    "nexss py install <module here> OR pip3 install <module here>"
+};
+```
+
+
+
 **"error (.\*?)":"solution text <found1>"** or if you will not include (.\*?) then <found1> won't be replaced.
 
 Example String: "mystring to match" : "this is the solution"
