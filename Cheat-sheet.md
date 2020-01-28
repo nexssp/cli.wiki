@@ -9,6 +9,10 @@ By default Nexss Programmer has some data filled in:
 
 ![image](https://user-images.githubusercontent.com/53263666/73312782-de5dc100-4229-11ea-9e6e-6809b96cb1af.png)
 
+## Pipe Nexss Commands as well as others
+
+![image](https://user-images.githubusercontent.com/53263666/73312996-5cba6300-422a-11ea-91e0-f977bffa66f4.png)
+
 
 ## Parameters
 
