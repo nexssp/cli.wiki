@@ -12,3 +12,5 @@ If you need Powershell latest stable version : [Powershell](https://github.com/P
 If you have 2 versions of Powershell installed (5 and 6) you can easy switch between them.
 
 ![image](https://user-images.githubusercontent.com/53263666/72800507-d1e4d180-3c47-11ea-904d-182a0101dbf9.png)
+
+more about Powershell like colors: [Powershell](Powershell)
