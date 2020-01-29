@@ -1,6 +1,6 @@
 ## Color Themes in Powershell
 
-To manage presets on your Powershell you can use great tool from Luke [Luke Sampson](https://github.com/lukesampson): **concfg**.
+To manage presets on your Powershell you can use great tool from [Luke Sampson](https://github.com/lukesampson): **concfg**.
 
 ### Reset **Powershell** to default colors
 
