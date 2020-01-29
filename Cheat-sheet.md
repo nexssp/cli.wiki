@@ -25,8 +25,8 @@ nexss Data/Concat --concatFields="cwd,debug"
 
 ```sh
 nexss --version # eg. 2.0.6
-nexss myprogram.js --fields="cwd,debug" # will display only cwd and debug data fields
-nexss myprogram.js --field=cwd # will only display value of cwd (So current working directory)
+nexss myprogram.js --nxsFields="cwd,debug" # will display only cwd and debug data fields (" is required)
+nexss myprogram.js --nxsField=cwd # will only display value of cwd (So current working directory)
 ```
 
 ## Files
