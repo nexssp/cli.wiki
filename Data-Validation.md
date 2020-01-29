@@ -17,3 +17,7 @@ output:
     validate:
       - type: required
 ```
+
+## Example of Validated Data
+
+![image](https://user-images.githubusercontent.com/53263666/73393436-ed9d4700-42db-11ea-8c3f-0189cab53e68.png)
