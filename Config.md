@@ -11,6 +11,14 @@ run `nexss Nexss/PackageBrowser`
 name: myproject
 author: Marcin Polak mapoart@gmail.com
 debug: true
+input:
+  - name: file
+    validate:
+      - type: required
+output:
+  - name: text
+    validate:
+      - type: required
 data: # Add your custom data to pass in
   x: 1
   y: 2
