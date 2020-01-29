@@ -27,3 +27,4 @@
   - [Troubleshooting](Troubleshooting)
   - [Nexss CLI Development](Nexss-CLI-Development)
   - [Donate](Donate)
+  - [Powershell](Powershell)
