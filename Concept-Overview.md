@@ -27,7 +27,7 @@ nexss lua default compiler lua53 # for lua 5.3
 nexss py default compiler python2 # for Python 2
 nexss py default compiler python3 # for Python 3
 nexss py default compiler blender # for Blender
-nexss py default compuler Gimp
+nexss py default compiler Gimp
 ```
 
 ## Use Predefined Templates
