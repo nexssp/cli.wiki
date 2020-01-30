@@ -1,0 +1,61 @@
+## Nexss Programmer testing framework - alpha version
+
+### Example: Languages tests
+
+**values**- extensions of languages [".js",".pl",".lua","tcl"]  
+**startFrom** - eg: ".pl" - will start testing from the .pl ommiting the .js (handy in the development)  
+**EndWith** - eg: ".lua" - will stop testing on .lua (handy in the development)  
+**ommit** - eg: [".pl",".lua"] - will ommit these 2 languages..  
+**tests**:  
+* title - display during testing, the title for the test  
+* type - shouldContain, shouldNotContain (self explanetory)  
+* params - [commandToExe, StringOrRegularExpression, options]  
+
+
+
+
+
+```js
+module.exports = {
+  values,
+  startFrom: "",
+  endsWith: "",
+  omit: [
+    ".html", // No json parsing
+    ".json", // To Add combine json
+    ".tcl",
+    ".pd",
+    ".scala",
+    ".hs",
+    ".kts",
+    ".vbs",
+    ".wsf"
+  ],
+  tests: [
+    {
+      title: "Test Compilers",      
+      tests: [
+        {
+          title: "Creating file for ${ext}",
+          type: "shouldContain",
+          params: [
+            "nexss file add Default${ext} --t=default --f",
+            "OK  File (.*) has been created"
+          ]
+        },
+        {
+          title: "Test without Unicode",
+          type: "shouldContain",
+          params: ["nexss Default${ext}", `"test":(.*)"test"`]
+        },
+        {
+          title: "Test Unicode characters",
+          type: "shouldContain",
+          params: ["nexss Default${ext} --test", `"test":(.*)"test"`]
+        }
+      ]
+    }
+  ]
+};
+
+```
