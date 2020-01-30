@@ -12,9 +12,9 @@
 * type - shouldContain, shouldNotContain (self explanetory)  
 * params - [commandToExe, StringOrRegularExpression, options]  
 
-
-
-
+    - commandToExe - eg: `nexss file add Default${ext} --t=default --f`   - where ${ext} will be replaced by the actual value
+    - StringOrRegularExpression - eg: `OK  File (.*) has been created`   - regular expression which need to be found OR shouldn't be there (depends on **shouldContain** or **shouldNotContain**)
+    - options - for now only options.chdir is available eg: `{chdir: "MyTestProject"}`
 
 ```js
 module.exports = {
