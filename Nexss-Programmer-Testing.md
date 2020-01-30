@@ -6,11 +6,12 @@
 ### Example: Languages tests
 
 #### Global parameters
-**values**- extensions of languages [".js",".pl",".lua","tcl"]  
-**startFrom** - eg: ".pl" - will start testing from the .pl ommiting the .js (handy in the development)  
-**EndWith** - eg: ".lua" - will stop testing on .lua (handy in the development)  
-**ommit** - eg: [".pl",".lua"] - will ommit these 2 languages..  
+**values**- (optional) extensions of languages [".js",".pl",".lua","tcl"]  
+**startFrom** - (optional) eg: ".pl" - will start testing from the .pl ommiting the .js (handy in the development)  
+**EndWith** - (optional) eg: ".lua" - will stop testing on .lua (handy in the development)  
+**ommit** - (optional) eg: [".pl",".lua"] - will ommit these 2 languages..  
 #### Each Test parameters
+tests (required):
 * title - display during testing, the title for the test  
 * type - shouldContain, shouldNotContain (self explanetory)  
 Below is just example when changed shouldContain -> shouldNotContain - display what should not be there...
