@@ -1,6 +1,12 @@
 ## Nexss Programmer testing framework - beta version
 
-`nexss test` to display available tests (if you are in the nexss programmer project then it will display the project related tests which is main folder of the project **./test.nexss**)
+```sh
+nexss test # if you are not in the Nexss Programmer project will display global tests like Nexss Core
+nexss test all # will run all tests in the folder test.nexss (global or project)
+nexss Id test all # (will run the test for package) in this case package Id
+```
+
+`nexss test` to display available tests (if you are in the nexss programmer project then it will display the project related tests which is main folder of the project **./test.nexss**)  
 ![image](https://user-images.githubusercontent.com/53263666/73446315-d0f52380-435c-11ea-97c4-4dd470711a48.png)
 
 ### Example: Languages tests
