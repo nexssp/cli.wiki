@@ -10,6 +10,10 @@
 #### Each Test parameters
 * title - display during testing, the title for the test  
 * type - shouldContain, shouldNotContain (self explanetory)  
+Below is just example when changed shouldContain -> shouldNotContain - display what should not be there...
+![image](https://user-images.githubusercontent.com/53263666/73445995-3e548480-435c-11ea-82d1-5aedcff0f73f.png)
+
+
 * params - [commandToExe, StringOrRegularExpression, options]  
 
     - commandToExe - eg: `nexss file add Default${ext} --t=default --f`   - where ${ext} will be replaced by the actual value
