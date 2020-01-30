@@ -1,6 +1,9 @@
 ## Nexss Programmer testing framework - alpha version
 
-### Example: Languages tests
+`nexss test` to display available tests 
+![image](https://user-images.githubusercontent.com/53263666/73446315-d0f52380-435c-11ea-97c4-4dd470711a48.png)
+
+### Ex0ample: Languages tests
 
 #### Global parameters
 **values**- extensions of languages [".js",".pl",".lua","tcl"]  
