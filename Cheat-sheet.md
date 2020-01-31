@@ -34,8 +34,10 @@ Nexss Programmer display messsages and errors during run. It's a bit special bec
 - `NEXSS/warn:Display warning message`  
 ![image](https://user-images.githubusercontent.com/53263666/73504946-52869900-43d1-11ea-9fea-9fdf4aeeac2a.png)
 - If you put to the STDERR text it will display as error with extra information inside eg:
-
 ![image](https://user-images.githubusercontent.com/53263666/73504854-0f2c2a80-43d1-11ea-958a-d2b471e726eb.png)
+- For debuging the Nexss Programmer CLI App use trace
+- `NEXSS/trace:Display trace message`  
+![image](https://user-images.githubusercontent.com/53263666/73505154-f5d7ae00-43d1-11ea-8e9b-06037ad5989a.png)
 
 ## Global
 
