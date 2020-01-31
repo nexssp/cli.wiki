@@ -21,6 +21,22 @@ By default Nexss Programmer has some data filled in:
 nexss Data/Concat --concatFields="cwd,debug" 
 ```
 
+## Messages and Errors
+
+Nexss Programmer display messsages and errors during run. It's a bit special because every message or error going through STDERR package
+
+- `NEXSS/ok:My ok message`  
+![image](https://user-images.githubusercontent.com/53263666/73504903-32ef7080-43d1-11ea-8df0-9814c111d246.png)
+- `NEXSS/info:My info message`  
+![image](https://user-images.githubusercontent.com/53263666/73505097-c9bc2d00-43d1-11ea-9d0f-f7b39afda58d.png)
+- `NEXSS/error:Just display error message`  
+![image](https://user-images.githubusercontent.com/53263666/73504997-7b0e9300-43d1-11ea-8d42-f7c0aae73017.png)
+- `NEXSS/warn:Display warning message`  
+![image](https://user-images.githubusercontent.com/53263666/73504946-52869900-43d1-11ea-9fea-9fdf4aeeac2a.png)
+- If you put to the STDERR text it will display as error with extra information inside eg:
+
+![image](https://user-images.githubusercontent.com/53263666/73504854-0f2c2a80-43d1-11ea-958a-d2b471e726eb.png)
+
 ## Global
 
 ```sh
