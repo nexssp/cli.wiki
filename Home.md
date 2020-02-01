@@ -6,6 +6,9 @@ Welcome to      ____
 |          ``| |___________  ..''      ``.. ....''             ....''
 Programmer Documentation
 ```
+
+**The Nexss Programmer** has been moved to the different **private** repository. This is however fully working version which will be **still supported if there are any bugs or questions or contributions**.
+
 Install from **Powershell**:  
 `Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
 
