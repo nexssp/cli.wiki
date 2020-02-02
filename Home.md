@@ -7,7 +7,11 @@ Welcome to      ____
 Programmer Documentation - Final Free Student Version
 ```
 
-**The Nexss Programmer** has been moved to the different **private** repository. This is however fully working version which will be **still supported if there are any bugs or questions or contributions**.
+From the 1st of Februrary 2020, This **Free, Educational, Open Source**, fully functional version of **The Nexss Programmer** will be **still supported if there are any bugs, questions or contributions**. Please remember to keep the copyright notice if you are using it for any purposes.
+
+From now, the next version(s) of this software has been moved to the different **private** repository under the different licensing terms.   
+Contact us for the details,  
+**Nexss.com TEAM**
 
 Install from **Powershell**:  
 `Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
