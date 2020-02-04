@@ -1,8 +1,4 @@
-## Text Tutorials
-
-[Using Template Package](Tutorial-Template-Package)
-
-## Video Tutorials (WIP)
+## Video Tutorials
 
 [New **Innovative** and **Evolutionary** _Programming_ Tool](https://www.youtube.com/watch?v=eCxKYMtALDU)  
 [25 **programming languages** in the Nexss Programmer 2.0](https://youtu.be/u5up3eRjWto)  
@@ -12,3 +8,8 @@
 [Convert Recorded Desktop Area Video To Gif (moviepy, imageio)](https://www.youtube.com/watch?v=02jVlJz-qnI)  
 [Render in Blender results from almost **30 programming languages** (Lua, Rust, R example)](https://youtu.be/1lT_chj4_2Y)  
 [Package Browser - GUI Example (TCL/TK + NodeJS) | Free Programming Tool](https://youtu.be/dEc7Z-AKafs)
+
+## Text Tutorials (WIP)
+
+[Using Template Package](Tutorial-Template-Package)
+
