@@ -45,7 +45,7 @@ If you are having errors about tls/ssl channel please run first:
 
 ---
 
-For installing the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
+For installing some of the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
 
 ## Soon Nexss Programmer 2.1 with GUI!
 
