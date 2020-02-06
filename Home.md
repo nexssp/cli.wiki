@@ -6,7 +6,7 @@ Welcome to      ____
 |          ``| |___________  ..''      ``.. ....''             ....''
 Programmer Documentation - Final Free Student Version
 ```
-[Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) Auto Hot Key, AutoIt, Bash, C, C++, C#, Dart, Elixir, Erlang, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, Nim, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
+[Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) Auto Hot Key, AutoIt, Bash, C, C++, C#, Dart, Elixir, Erlang, Fortran, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, Nim, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
 
 <p align="center">
 <b><a href="https://github.com/nexssp/cli/wiki/Concept-Overview">Overview</a></b> |
