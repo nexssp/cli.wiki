@@ -1,9 +1,14 @@
 Please run this command from **Powershell** (Best is version 6 but also 5 will work):
 
-Install from **Powershell**: `Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
+Install from **Powershell**: 
+```sh 
+Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex 
+```
 
 If you are having errors about tls/ssl channel please run first:  
-`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
+```sh
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+```
 
 If you need Powershell latest stable version : [Powershell](https://github.com/PowerShell/PowerShell/releases/tag/v6.2.3) 
 
