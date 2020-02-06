@@ -11,6 +11,7 @@ Programming languages implemented in Nexss Programmer. Updated: 19 January 2020
 | Dart					| dart			  | https://dart.dev					|		
 | Elixir				| exs		   	  | https://elixir-lang.org				|
 | Erlang				| erl			  | https://www.erlang.org				|
+| Fortran				| f90, f		  | https://www.fortran.com				|
 | Go					| go			  | https://golang.org					|
 | Haskell				| hs			  | https://www.haskell.org				|
 | Haxe					| hx			  | https://haxe.org					|
