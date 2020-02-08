@@ -23,7 +23,3 @@ Solution: Please move to other folder as you cannot run from the installation fo
 ## Windows 7 Issues
 
 To Install Powershell you need to install WMF5.1 from Microsoft Website: [WMF 5.1 - Windows Management Framework](http://aka.ms/wmf5download)
-
-## Powershell Issues
-
-if you have an issue like: "execution of this script is disabled" OR "get-help about_signig" you may want to run **`Set-ExecutionPolicy RemoteSigned -scope CurrentUser`** on your **PowerShell** terminal.
