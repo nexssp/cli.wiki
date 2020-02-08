@@ -9,7 +9,7 @@ files:
 however on the command line we need to add " :
 
 ```ps1
-Data/Concat --concatFields="cwd,start"
+nexss Data/Concat --concatFields="cwd,start"
 ```
 
 
