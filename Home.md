@@ -6,7 +6,7 @@ Welcome to      ____
 |          ``| |___________  ..''      ``.. ....''             ....''
 Programmer Documentation - Final Free Student Version
 ```
-NOTE: _**Nexss Programmer DOES NOT need administrative rights**_ so it is very safe. Try it today and save your time!
+NOTE: _**Nexss Programmer DOES NOT need administrative rights for your operating system**_ so it is very safe. Try it today and save your time!
 
 [Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) Auto Hot Key, AutoIt, Bash, C, C++, C#, Dart, Elixir, Erlang, Fortran, Go, Haskell, Haxe, HTML, Java, Julia, Kotlin, Lua, Nim, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, VBScript, Windows Scripting Host
 
