@@ -36,5 +36,6 @@ Programming languages implemented in Nexss Programmer. Updated: 19 January 2020
 | Scala					| scala			  | https://www.scala-lang.org			|
 | TCL/TK				| tcl			  | https://www.tcl.tk					|
 | TypeScript			| ts			  | https://www.typescriptlang.org		|
+| V 					| vbs			  | https://vlang.io/					|
 | VBScript 				| vbs			  | 									|
 | Windows Script Host 	| wsf			  |										|
