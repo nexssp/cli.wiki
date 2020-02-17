@@ -1,4 +1,4 @@
-Programming languages implemented in Nexss Programmer. Updated: 16 February 2020
+Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
 | Language      		| File Extensions | URL   								|
 | --------------------- |-----------------| ------------------------------------|
 | [Auto Hot Key](https://github.com/nexssp/language_ahk)  		| ahk		      | https://www.autohotkey.com			|
@@ -7,7 +7,8 @@ Programming languages implemented in Nexss Programmer. Updated: 16 February 2020
 | Batch					| bat			  | https://microsoft.com   			|
 | C						| c				  | https://clang.llvm.org				|
 | C++					| cpp, cc 		  | https://isocpp.org					|
-| C#					| cs			  | https://microsoft.com				|	
+| C#					| cs			  | https://microsoft.com				|
+| Coffee Script   		| coffee		  | https://coffeescript.org			|
 | D 					| d 			  | https://dlang.org					|
 | Dart					| dart			  | https://dart.dev					|		
 | Elixir				| exs		   	  | https://elixir-lang.org				|
