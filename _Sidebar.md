@@ -14,7 +14,7 @@
   - [Languages](Languages)
   - [Errors Solutions](Errors-Solutions)
   - [Commands](Commands)
-  - [Packages/Projects](Packages)
+  - [Packages / Projects](Packages)
   - [Config](Config)
   - [Processes](Processes)
   - [Server](Server)
