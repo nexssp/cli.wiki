@@ -2,7 +2,6 @@
 - Getting Started
   - [Overview](Concept-Overview)
   - [Quick Start](Quick-Start)
-  - [Manual Installation](Manual-Installation)
   - [Cheat sheet](Cheat-sheet)
   - [Tutorials](Tutorials)
   - [Multiple OSes](Multiple-OSes)
