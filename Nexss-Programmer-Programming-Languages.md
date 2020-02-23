@@ -20,6 +20,7 @@ Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
 | Haxe					| hx			  | https://haxe.org					|
 | HTML					| html			  |										|
 | Java					| java			  | https://www.java.com				|
+| JSON					| json			  | https://www.json.org				|
 | Julia					| jl			  | https://julialang.org				|
 | Kotlin				| kts			  | https://kotlinlang.org				|
 | Lua					| lua			  | https://www.lua.org					|
