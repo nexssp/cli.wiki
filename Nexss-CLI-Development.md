@@ -11,9 +11,11 @@ process.nexssCurrentCommand // containes current command which is run
 
 Below multilines will be replaced by && and for Powershell ; so you can use multiline commands for install
 
+Example of installing vlang
+
 ```js
     install: `Invoke-WebRequest -Uri https://github.com/vlang/v/releases/latest/download/v_windows.zip -OutFile ${process.env.NEXSS_APPS_PATH}/vlang/v_windows.zip
 cd ${process.env.NEXSS_APPS_PATH}/vlang
-#make.bat
-#nexss System/Env/EnsurePath --EnvPathAdd=${process.env.NEXSS_APPS_PATH}/vlang`,
+make.bat
+nexss System/Env/EnsurePath --EnvPathAdd=${process.env.NEXSS_APPS_PATH}/vlang`,
 ```
