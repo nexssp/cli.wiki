@@ -8,6 +8,7 @@ Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
 | C						| c				  | https://clang.llvm.org				|
 | C++					| cpp, cc 		  | https://isocpp.org					|
 | C#					| cs			  | https://microsoft.com				|
+| Clojure   		| clj| https://clojure.org			|
 | Coffee Script   		| coffee		  | https://coffeescript.org			|
 | D 					| d 			  | https://dlang.org					|
 | Dart					| dart			  | https://dart.dev					|		
