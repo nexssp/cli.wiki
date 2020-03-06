@@ -24,6 +24,8 @@ module.exports = {
     "nexss py install <module> OR pip3 install <module>",
   "ModuleNotFoundError: No module named '(?<found1>.*?)'":
     "nexss py install <found1> OR pip3 install <found1>",
+  'invalid command name "(?<command>.*?)".*\\(file "(?<file>.*?)" line (?<line>.*?)\\)':
+    "Check the word/command '<command>' line: <line> in the file: <file>",
   'invalid command name "(?<found1>.*?)"': function(
     errorBody,
     filename,
