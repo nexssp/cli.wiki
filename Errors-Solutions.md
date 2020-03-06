@@ -9,10 +9,10 @@ Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up du
 - **Named Groups** - (?\<found1\>.\*?) some string (?\<found2\>.\*?) - more info about named groups [here](https://javascript.info/regexp-groups#named-groups), or example of config: [Java Errors Solutions Example](https://github.com/nexssp/language_java/blob/master/nexss.java.errors.js)
 - **Function** - you can write own functions for error solutions (like automatic fixes etc.). Function can take 4 parameters: solution(**errorBody**, **filename**, **arrayMatch**, **langConfig**)
 
-- errorBody - is the error returned by the compiler
-- filename - is the filename of the file coused the error
-- arrayMatch - is the capturing group information
-- langConfig - is the whole language configuration as object
+	- errorBody - is the error returned by the compiler
+	- filename - is the filename of the file coused the error
+	- arrayMatch - is the capturing group information
+	- langConfig - is the whole language configuration as object
 
 #### Example of 3 different error solutions possible as above
 
