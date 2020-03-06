@@ -7,6 +7,12 @@ Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up du
 - **String** - any string to be matched - {"pattern":"solution"}
 - **Capturing Group** - string + one (\*.?) - when found \<found1\> will be replaced.
 - **Named Groups** - (?\<found1\>.\*?) some string (?\<found2\>.\*?) - more info about named groups [here](https://javascript.info/regexp-groups#named-groups), or example of config: [Java Errors Solutions Example](https://github.com/nexssp/language_java/blob/master/nexss.java.errors.js)
+- **Function** - you can write own functions for error solutions (like automatic fixes etc.). Function can take 4 parameters: solution(**errorBody**, **filename**, **arrayMatch**, **langConfig**)
+
+- errorBody - is the error returned by the compiler
+- filename - is the filename of the file coused the error
+- arrayMatch - is the capturing group information
+- langConfig - is the whole language configuration as object
 
 #### Example of 3 different error solutions possible as above
 
@@ -17,7 +23,21 @@ module.exports = {
   "ModuleNotFoundError: No module named '(.*?)'":
     "nexss py install <module> OR pip3 install <module>",
   "ModuleNotFoundError: No module named '(?<found1>.*?)'":
-    "nexss py install <found1> OR pip3 install <found1>"
+    "nexss py install <found1> OR pip3 install <found1>",
+  'invalid command name "(?<found1>.*?)"': function(
+    errorBody,
+    filename,
+    arrayMatch,
+    languageConfig
+  ) {
+    console.log(
+      "Example of function as error solution",
+      errorBody,
+      filename,
+      arrayMatch,
+      languageConfig
+    );
+  }
 };
 ```
 
