@@ -77,3 +77,19 @@ You can add or ovewrite already defined errors in the \_nexss.yml like example b
 errors:
   "address already in use :::(.*?)\r\n": "Find process and kill it by: nexss ps find port <found1> && nexss ps stop <founded pid>"
 ```
+## Replacer
+
+You can add replacer which will replace strings, for example if you define error and in capture group you have package function and you want to install package, you can provide package name not function.
+
+```js
+languageConfig.replacer = __dirname + "/nexss.haskell.replacer.js"; // replace strings in errors solutions
+```
+
+and file looks like:
+
+so in this example if in solution 'Data.Aeson' will appear it will be replaced by 'aeson'. Example is from Haskell Lanugage.
+```js
+module.exports = {
+  "Data.Aeson": "aeson"
+};
+```
