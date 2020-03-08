@@ -26,7 +26,7 @@ files:
 ```
 ## Change compiler through command line
 ```sh
-nexss .\my.py --nxsCompiler="blender --background"
+nexss my.py --nxsCompiler="blender --background"
 ```
 ## Get info about language
 
