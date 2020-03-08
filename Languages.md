@@ -17,14 +17,17 @@ nexss lua default compiler lua54 # sets compiler to lua 5.3,
 # note: you must pass correct compiler name.
 ```
 
-## Set compiler per project
+## Set compiler per file
 You can also specify custom compiler name per project eg.(selected blender compiler - see all compilers for python `nexss py compilers`)
 ```yml
 files:
   - name: src/nexssBlender.py
     compiler: blender src/nexsstest.blend --background
 ```
-
+## Change compiler through command line
+```sh
+nexss .\my.py --nxsCompiler="blender --background"
+```
 ## Get info about language
 
 ```sh
