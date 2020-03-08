@@ -4,7 +4,7 @@
   - [Quick Start](Quick-Start)
   - [Cheat sheet](Cheat-sheet)
   - [Tutorials](Tutorials)
-  - [Multiple OSes](Multiple-OSes)
+  - [Multiple OS'es](Multiple-OSes)
 - Nexss Programmer Parts
   - [Files](Files)
   - [Sequences](Sequences)
