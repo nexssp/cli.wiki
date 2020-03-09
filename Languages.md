@@ -24,6 +24,12 @@ files:
   - name: src/nexssBlender.py
     compiler: blender src/nexsstest.blend --background
 ```
+Also the easier method is to add `nexss-compiler: ` to your program (no need to add it to the config file), for example if you have only one file and you just want it to run
+
+eg. in python file add to the top of your page
+```py
+# nexss-compiler: blender --background
+```
 ## Change compiler through command line
 ```sh
 nexss my.py --nxsCompiler="blender --background"
