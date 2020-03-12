@@ -12,4 +12,5 @@
 ## Text Tutorials (WIP)
 
 [Using Template Package](Tutorial-Template-Package)
+[Add system/user path with command line ()](Manage system/user paths by command line)
 
