@@ -3,5 +3,6 @@ When we edit environment path variable on Windows we can get to the point where 
 We can edit this path using Nexss Programmer System/Env Package
 
 ```sh
-nexss System/Env/EnsurePath --EnvPathAdd c:\x74\php\ # Will check if this path already exists in the path, if not will add it.
+# this command will check if this path already exists in the path, if not will add 
+nexss System/Env/EnsurePath --EnvPathAdd c:\x74\php\ it.
 ```
