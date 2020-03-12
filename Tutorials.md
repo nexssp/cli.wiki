@@ -11,6 +11,6 @@
 
 ## Text Tutorials (WIP)
 
-[Using Template Package](Tutorial-Template-Package)
-[Manage system/user paths by command line](Manage system/user paths by command line)
+[Using Template Package](Tutorial-Template-Package)  
+[Manage system/user paths by command line](Manage-system-user-paths-command-line)
 
