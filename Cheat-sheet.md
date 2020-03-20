@@ -19,6 +19,10 @@ By default Nexss Programmer has some data filled in:
 ```sh
 # parameters with not alphanumeric characters like ,(comma) needs to be surrounded by " or '
 nexss Data/Concat --concatFields="cwd,debug" 
+# From version 2.0.9 you can pass/combine parameters in the command line eg:
+# eg:
+nexss Id --x=myfolder --myenv='${process.env.NEXSS_APPS_PATH}\\${x}'
+nexss id --x=1000 --y=2 --sum='${x+y}' --pow='${x**y}'
 ```
 
 ## Messages and Errors
