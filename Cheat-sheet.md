@@ -1,6 +1,6 @@
 ## Dry Run
 ```sh
-nexss Id --nxsDry # nxsDry will show the queue of programs which will be run (not execute anything) - only **2.1+** version
+nexss Id --nxsDry # nxsDry (not execute anything - info) - only **2.1+** version
 ```
 
 ## Start Data
