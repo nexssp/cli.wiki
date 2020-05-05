@@ -1,3 +1,8 @@
+## Dry Run
+```sh
+nexss Id --nxsDry # nxsDry will show the queue of programs which will be run (not execute anything) - only **2.1+** version
+```
+
 ## Start Data
 
 Example command: `nexss Id`
