@@ -15,8 +15,9 @@ nexss Data/Concat --concatFields="cwd,start"
 
 ```sh
 nexss src/my.jl # if no output debug with
-nexss src/my.jl --debug # you should see waiting for... waiting for  julia src\my.jl --debug
-# then paste in your command line julia src\my.jl and see the output. Maybe your compiler has been deleted manually
+nexss src/my.jl --debug # you should see:waiting for  julia src\my.jl --debug
+# then paste in your command line julia src\my.jl and see the output. 
+# Maybe your compiler has been deleted manually
 # then you need to reinstall it manually or delete it, then nexss programmer will re-install it
 # cmd /c where julia # will search which compiler (in this case julia) is used.
 
