@@ -1,14 +1,15 @@
-Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
+Programming languages implemented in Nexss Programmer. Updated: 08 June 2020
 | Language      		| File Extensions | URL   								|
 | --------------------- |-----------------| ------------------------------------|
-| Auto Hot Key 		| ahk		      | https://www.autohotkey.com			|
+| Auto Hot Key 		    | ahk		      | https://www.autohotkey.com			|
 | Auto It       		| au3		      | https://www.autoitscript.com 		|
 | Bash          		| sh	          | https://www.gnu.org/software/bash 	|
 | Batch					| bat			  | https://microsoft.com   			|
 | C						| c				  | https://clang.llvm.org				|
 | C++					| cpp, cc 		  | https://isocpp.org					|
 | C#					| cs			  | https://microsoft.com				|
-| Clojure   		| clj| https://clojure.org			|
+| Clojure   		    | clj             | https://clojure.org			        |
+| Coconut   		    | coco            | https://coconut-lang.org	        |
 | Coffee Script   		| coffee		  | https://coffeescript.org			|
 | D 					| d 			  | https://dlang.org					|
 | Dart					| dart			  | https://dart.dev					|		
@@ -20,6 +21,7 @@ Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
 | Haskell				| hs			  | https://www.haskell.org				|
 | Haxe					| hx			  | https://haxe.org					|
 | HTML					| html			  |										|
+| Hy					| hy			  |	https://docs.hylang.org				|
 | Java					| java			  | https://www.java.com				|
 | JSON					| json			  | https://www.json.org				|
 | Julia					| jl			  | https://julialang.org				|
@@ -39,6 +41,6 @@ Programming languages implemented in Nexss Programmer. Updated: 17 February 2020
 | Scala					| scala			  | https://www.scala-lang.org			|
 | TCL/TK				| tcl			  | https://www.tcl.tk					|
 | TypeScript			| ts			  | https://www.typescriptlang.org		|
-| V 					| v			  | https://vlang.io/					|
+| V 					| v			      | https://vlang.io/					    |
 | VBScript 				| vbs			  | 									|
 | Windows Script Host 	| wsf			  |										|
