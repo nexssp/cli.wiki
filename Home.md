@@ -47,6 +47,12 @@ If you are having errors about tls/ssl channel please run first:
 
 ---
 
+To the Nexss Framework we have implemented many programming languages and these programming languages are not maintained by Nexss so please contact the respective maintainers if you have any questions or issues. All websites with the contact information are listed on the [Nexss Programmer Programming Languages List](Nexss-Programmer-Programming-Languages) page.
+
+If you're the maintainer of a the language or technology not listed / implemented in the Nexss Programmer and would like your project listed here don't hesitate to contact us.
+
+---
+
 For installing some of the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
 
 ## Nexss Programmer GUI Preview
