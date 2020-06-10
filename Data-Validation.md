@@ -6,16 +6,19 @@ Below example _will validate_ module that needs to have 2 **required** fields:
 -**output**: called 'file'  
 
 ```yml
-name: OCR
+name: Email
 debug: true
 input:
-  - name: file
+  - name: _imap_username
+    validate:
+      - type: required
+  - name: _imap_password
     validate:
       - type: required
 output:
-  - name: text
+  - name: emailTotal
     validate:
-      - type: required
+      - type: number
 ```
 
 ## Example of Validated Data
