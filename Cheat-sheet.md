@@ -1,3 +1,13 @@
+## Debug Run
+
+From version 2.1 there is new feature `--nxsDebug` which shows detailed information during project, or .nexss files run. Shows also how the data is changing during execution.
+
+```sh
+nexss myfile.js --nxsDebug
+nexss myfile.nexss --nxsDebug
+nexss MyProject --nxsDebug
+```
+
 ## Dry Run
 ```sh
 nexss Id --nxsDry # nxsDry (not execute anything - info) - only **2.1+** version
