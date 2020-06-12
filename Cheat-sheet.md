@@ -20,7 +20,7 @@ By default Nexss Programmer has some data filled in:
 
 
 ## Parameters
-
+All below can be used in the json file eg. config.json. (Nexss Programmer 2.1)
 ```sh
 # parameters with not alphanumeric characters like ,(comma) needs to be surrounded by " or '
 nexss Data/Concat --concatFields="cwd,debug" 
@@ -28,6 +28,8 @@ nexss Data/Concat --concatFields="cwd,debug"
 # eg:
 nexss Id --x=myfolder --myenv='${process.env.NEXSS_APPS_PATH}\\${x}'
 nexss id --x=1000 --y=2 --sum='${x+y}' --pow='${x**y}'
+# from 2.1
+nexss Id --arch='${process.arch===\"x64\"?64:32}'
 ```
 
 ## Messages and Errors
