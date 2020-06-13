@@ -39,7 +39,7 @@ nexss Data/Concat --concatFields="cwd,debug"
 # From version 2.0.9 you can pass/combine parameters in the command line eg:
 # eg:
 nexss Id --x=myfolder --myenv='${process.env.NEXSS_APPS_PATH}\\${x}'
-nexss id --x=1000 --y=2 --sum='${x+y}' --pow='${x**y}'
+nexss id --x=1000 --y=2 --sum='${x+y}' --pow='${x**y}'# ${} must be surrounded only by ' not " !!
 # from 2.1
 nexss Id --arch='${process.arch===\"x64\"?64:32}'
 ```
