@@ -1,46 +1,48 @@
-Programming languages implemented in Nexss Programmer. Updated: 08 June 2020
-| Language      		| File Extensions | URL   								|
-| --------------------- |-----------------| ------------------------------------|
-| Auto Hot Key 		    | ahk		      | https://www.autohotkey.com			|
-| Auto It       		| au3		      | https://www.autoitscript.com 		|
-| Bash          		| sh	          | https://www.gnu.org/software/bash 	|
-| Batch					| bat			  | https://microsoft.com   			|
-| C						| c				  | https://clang.llvm.org				|
-| C++					| cpp, cc 		  | https://isocpp.org					|
-| C#					| cs			  | https://microsoft.com				|
-| Clojure   		    | clj             | https://clojure.org			        |
-| Coconut   		    | coco            | https://coconut-lang.org	        |
-| Coffee Script   		| coffee		  | https://coffeescript.org			|
-| D 					| d 			  | https://dlang.org					|
-| Dart					| dart			  | https://dart.dev					|		
-| Elixir				| exs		   	  | https://elixir-lang.org				|
-| Erlang				| erl			  | https://www.erlang.org				|
-| Fortran				| f90, f		  | https://www.fortran.com				|
-| Go					| go			  | https://golang.org					|
-| Groovy				| groovy		  | http://groovy-lang.org				|
-| Haskell				| hs			  | https://www.haskell.org				|
-| Haxe					| hx			  | https://haxe.org					|
-| HTML					| html			  |										|
-| Hy					| hy			  |	https://docs.hylang.org				|
-| Java					| java			  | https://www.java.com				|
-| JSON					| json			  | https://www.json.org				|
-| Julia					| jl			  | https://julialang.org				|
-| Kotlin				| kts			  | https://kotlinlang.org				|
-| Lua					| lua			  | https://www.lua.org					|
-| Nim					| nim			  | https://nim-lang.org				|
-| NodeJS				| js			  | https://nodejs.org					|
-| Perl					| pl			  | https://www.perl.org				|
-| PHP					| php			  | https://www.php.net					|
-| Powershell			| ps1			  | https://www.microsoft.com			|
-| PureData				| pd			  | https://puredata.info				|
-| Python 3				| py			  | https://www.python.org				|
-| R						| r				  | https://cran.r-project.org			|
-| Racket				| rkt			  | https://racket-lang.org				|
-| Ruby					| rb			  | https://www.ruby-lang.org			|
-| Rust					| rs			  | https://www.rust-lang.org			|
-| Scala					| scala			  | https://www.scala-lang.org			|
-| TCL/TK				| tcl			  | https://www.tcl.tk					|
-| TypeScript			| ts			  | https://www.typescriptlang.org		|
-| V 					| v			      | https://vlang.io/					    |
-| VBScript 				| vbs			  | 									|
-| Windows Script Host 	| wsf			  |										|
+Programming languages implemented in Nexss Programmer. Updated: 11 June 2020
+| Language      		| File Extensions | URL | NexssP Project  								|
+| --------------------- |-----------------| ------------------------------------|----|
+| Auto Hot Key 		    | ahk		      | https://www.autohotkey.com			| Yes
+| Auto It       		| au3		      | https://www.autoitscript.com 		| Yes
+| Bash          		| sh	          | https://www.gnu.org/software/bash 	| Yes
+| Basic          		| bas	          | https://www.freebasic.net			| * limited
+| Batch					| bat			  | https://microsoft.com   			| * limited
+| C						| c				  | https://clang.llvm.org				| Yes
+| C++					| cpp, cc 		  | https://isocpp.org					| Yes
+| C#					| cs			  | https://microsoft.com				| Yes
+| Clojure   		    | clj             | https://clojure.org			        | Yes
+| Coconut   		    | coco            | https://coconut-lang.org	        | * limited
+| Coffee Script   		| coffee		  | https://coffeescript.org			| Yes
+| D 					| d 			  | https://dlang.org					| * limited
+| Dart					| dart			  | https://dart.dev					| Yes		
+| Elixir				| exs		   	  | https://elixir-lang.org				| Yes
+| Erlang				| erl			  | https://www.erlang.org				| Yes
+| Fortran				| f90, f		  | https://www.fortran.com				| * limited
+| Go					| go			  | https://golang.org					| Yes
+| Groovy				| groovy		  | http://groovy-lang.org				| Yes
+| Haskell				| hs			  | https://www.haskell.org				| * limited
+| Haxe					| hx			  | https://haxe.org					| Yes
+| HTML					| html			  |										| - 
+| Hy					| hy			  |	https://docs.hylang.org				| * limited
+| Java					| java			  | https://www.java.com				| Yes
+| JSON					| json			  | https://www.json.org				| Yes
+| Julia					| jl			  | https://julialang.org				| Yes
+| Kotlin				| kts			  | https://kotlinlang.org				| Yes
+| Lua					| lua			  | https://www.lua.org					| Yes
+| Nim					| nim			  | https://nim-lang.org				| Yes
+| NodeJS				| js			  | https://nodejs.org					| Yes
+| Perl					| pl			  | https://www.perl.org				| Yes
+| PHP					| php			  | https://www.php.net					| Yes
+| Powershell			| ps1			  | https://www.microsoft.com			| Yes
+| PureData				| pd			  | https://puredata.info				| * limited
+| Python 3				| py			  | https://www.python.org				| Yes
+| R						| r				  | https://cran.r-project.org			| Yes
+| Racket				| rkt			  | https://racket-lang.org				| Yes
+| Ruby					| rb			  | https://www.ruby-lang.org			| Yes
+| Rust					| rs			  | https://www.rust-lang.org			| Yes
+| Scala					| scala			  | https://www.scala-lang.org			| Yes
+| TCL/TK				| tcl			  | https://www.tcl.tk					| Yes
+| TypeScript			| ts			  | https://www.typescriptlang.org		| Yes
+| V 					| v			      | https://vlang.io/					| * limited
+| VBScript 				| vbs			  | 									| * limited
+| Windows Script Host 	| wsf			  |										| * limited
+| Zig				 	| zig			  |	https://ziglang.org					| * limited
