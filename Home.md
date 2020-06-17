@@ -6,6 +6,9 @@ Welcome to      ____
 |          ``| |___________  ..''      ``.. ....''             ....''
 Programmer Documentation - Final Free Student Version
 ```
+**Nexss Programmer Presentation** (Youtube video):  
+[![Nexss Programmer Presentation](https://img.youtube.com/vi/vs2tXMrZzzs/0.jpg)](https://www.youtube.com/watch?v=vs2tXMrZzzs)
+
 NOTE: _**Nexss Programmer DOES NOT need administrative rights**_ for your operating system so it is very safe. Try it today and save your time!
 
 [Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) Auto Hot Key, AutoIt, Bash, Basic, Batch, C, C++, C#, Clojure, Coconut, Coffee Script, Dart, Elixir, Erlang, Fortran, Go, Groovy, Haskell, Haxe, HTML, Java, JSON, Julia, Kotlin, Lua, Nexss, Nim, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, V, VBScript, Windows Scripting Host, Zig
