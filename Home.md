@@ -6,6 +6,14 @@ Welcome to      ____
 |          ``| |___________  ..''      ``.. ....''             ....''
 Programmer Documentation - Final Free Student Version
 ```
+
+```sh
+# Switch between Nexss Programmer versions
+nexss --update master # latest version
+nexss --update 2.1
+nexss --update 2.0
+```
+
 **Nexss Programmer Presentation** (Youtube video):  
 [![Nexss Programmer Presentation](https://img.youtube.com/vi/vs2tXMrZzzs/0.jpg)](https://www.youtube.com/watch?v=vs2tXMrZzzs)
 
