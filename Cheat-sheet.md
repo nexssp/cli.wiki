@@ -1,3 +1,12 @@
+## Version Change
+
+```sh
+# Switch between Nexss Programmer versions
+nexss --update master # latest version
+nexss --update 2.1
+nexss --update 2.0
+```
+
 ## Debug Run
 
 From version 2.1 there is new feature `--nxsDebug` which shows detailed information during project, or .nexss files run. Shows also how the data is changing during execution.
