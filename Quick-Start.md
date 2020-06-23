@@ -9,10 +9,19 @@ If you are having errors about tls/ssl channel please run first:
 ```sh
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 ```
+## Switch between Nexss Programmer versions
+
+```sh
+# Switch between Nexss Programmer versions
+nexss --update master # latest version
+nexss --update 2.1
+nexss --update 2.0
+```
+
+## Working with Powershell
 
 If you need Powershell latest stable version : [Powershell](https://github.com/PowerShell/PowerShell#get-powershell) 
 
-## Working with Powershell
 
 If you have 2 versions of Powershell installed (5 and 6) you can easy switch between them.
 
