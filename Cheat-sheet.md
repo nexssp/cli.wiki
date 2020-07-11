@@ -18,6 +18,9 @@ nexss MyProject --nxsDebug
 nexss NyPRoject --nxsDebug=2 # different view of debugging
 nexss MyProject --nxsDebug=nodiff # will display data, not the changes of the data.
 ```
+## nxsStop
+
+if you pass nxsStop either in `--nxsStop` or in the data inside like in the package, the nexss programmer will stop in the next line.
 
 ## Dry Run
 ```sh
