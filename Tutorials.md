@@ -5,6 +5,10 @@
 
 WIP
 
+## Examples
+
+- **Autoprinting** - check your emails, find pdf attachments - <https://github.com/nexssp/package_nexss/tree/master/Examples/Autoprint>
+
 ## Video Tutorials
 
 [New **Innovative** and **Evolutionary** _Programming_ Tool](https://www.youtube.com/watch?v=eCxKYMtALDU)  
