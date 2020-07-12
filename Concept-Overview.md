@@ -61,3 +61,29 @@ nexss Nexss/PackageBrowser
 
 ![Nexss Programmer Sequence](https://user-images.githubusercontent.com/53263666/72731563-3d6d6700-3b94-11ea-9e1a-fc9168bcb9b3.png)
 
+## Use already created packages/commands etc
+
+Nexss contains packages folder which are nexss programmer commands/projects. If you wish create another command for nexss language or programs create new project anywere in the packages folder. (./nexss/packages/).
+
+Let say you created folder **@dev** like: `c:/Users/yourusername/.nexss/packages/@dev/` You can create there projects and it will be accessable from nexss programs and projects.
+
+### Nexss Language
+
+```nexss
+Id 
+Mouse/Move --x=1 --y=2
+@dev/MyModule --some=data
+@dev/AnotherCustomModule
+```
+
+### Nexss Project
+
+```yml
+files:
+  - name: Id
+  - name: Mouse/Move --x=1 --y=2
+  - name: @dev/MyModule --some=data
+  - name: @dev/AnotherCustomModule
+```
+
+
