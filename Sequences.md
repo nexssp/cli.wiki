@@ -16,6 +16,8 @@ sequences:
     - name: src/readdata.r
   www:
     - name: src/serverWWW.rs
+  about.pug:
+    seq: default # Example of usage of another sequence in sequence
 ```
 ## Example which diplay bigger sequence
 
