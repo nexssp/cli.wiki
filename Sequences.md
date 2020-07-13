@@ -17,7 +17,7 @@ sequences:
   www:
     - name: src/serverWWW.rs
   about.pug:
-    seq: default # Example of usage of another sequence in sequence
+    seq: default # Example of usage of another sequence in sequence 2.1.1+
 ```
 ## Example which diplay bigger sequence
 
