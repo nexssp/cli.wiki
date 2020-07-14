@@ -1,5 +1,7 @@
 ## Compile and Run Program
-Now almost [50 programming languages](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) implemented
+Now almost [50 programming languages](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) implemented.
+
+## Compile, execute programs from over 50 programming languages easy and fast
 
 This will install the compiler and run your program. 
 `nexss myprogram.php` or `nexss myprogram.js` # nexss myprogram.[language extension]
@@ -10,7 +12,7 @@ nexss myprogram.java # The same just for java
 ... # And this is for almost 50 programming languages
 ```
 
-## Get solution for your error
+## Use Error Solution Engine to speed up your learning and producing process..
 
 Nexss Programmer allows you to configure solutions for the languages, so when error appears solution is automatically displayed with the error so you can fix it immediatelly.
 
@@ -30,7 +32,7 @@ nexss py default compiler blender # for Blender
 nexss py default compiler Gimp
 ```
 
-## Use Predefined Templates
+## Learn and produce from predefined templates for each programming language
 
 ```sh
 nexss file add myprogram.js
