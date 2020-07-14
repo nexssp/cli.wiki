@@ -7,7 +7,7 @@ WIP
 
 ## Examples
 
-- **Autoprinting** - check your emails, find pdf attachments - <https://github.com/nexssp/package_nexss/tree/master/Examples/Autoprint>
+- **Autoprinting** - check your email, find pdf attachments and find invoices and print **(few lines to accomplish**) - <https://github.com/nexssp/package_nexss/tree/master/Examples/Autoprint>
 
 ## Video Tutorials
 
