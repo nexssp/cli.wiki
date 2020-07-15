@@ -135,7 +135,7 @@ nexss js default compiler unset # unset the default compiler so it will be taken
 nexss config get --json
 nexss config get --json --select sequences # for now the select only works with --json flag
 # for --select only JSON works for now.
-nexss config get --configPath c:/Users/mapoart/.nexss/packages/Demos/Start --select sequences --json 
+nexss config get --configPath c:/Users/mapoart/.nexss/packages/Nexss/Test/Sequences --select sequences --json
 ```
 
 
