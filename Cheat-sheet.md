@@ -44,7 +44,7 @@ By default Nexss Programmer has some data filled in:
 
 
 ## Parameters
-All below can be used in the json file eg. config.json. (Nexss Programmer 2.1)
+All below can also be used in the json file eg. config.json. (Nexss Programmer 2.1.0+)
 ```sh
 # parameters with not alphanumeric characters like ,(comma) needs to be surrounded by " or '
 nexss Data/Concat --concatFields="cwd,debug" 
