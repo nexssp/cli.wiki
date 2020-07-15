@@ -16,6 +16,8 @@ sequences:
     - name: src/readdata.r
   www:
     - name: src/serverWWW.rs
+  (?<page>.*).hnxs:
+    - name: Template src/views/pages/${page}.pug # Use named groups from regular expressions as params.
   about.pug:
     seq: default # Example of usage of another sequence in sequence 2.1.1+
   ^about(.)(.*): # Regular expression Capturing group. Data will be passed as nxsParam_0, 1, 2 (0 is a sequence), so you can use them in the templates, modules etc.
