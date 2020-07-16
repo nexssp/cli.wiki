@@ -56,6 +56,3 @@ If you're the maintainer of a the language or technology not listed / implemente
 ---
 
 For installing some of the compilers **Nexss Programmer** uses fantastic package manager tool from **Luke Sampson** [SCOOP](https://scoop.sh/)
-
-## Nexss Programmer GUI Preview
-
