@@ -7,6 +7,12 @@ Welcome to      ____
 Programmer Documentation - Final Free Student Version
 ```
 
+Install from **Powershell**:  
+`Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
+
+If you are having errors about tls/ssl channel please run first:  
+`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
+
 ```sh
 # Switch between Nexss Programmer versions
 nexss --update master # latest version
@@ -40,14 +46,6 @@ NOTE: _**Nexss Programmer DOES NOT need administrative rights**_ for your operat
         <img src="https://img.shields.io/badge/CHAT-ON%20DISCORD-brightgreen?style=for-the-badge" alt="License" />
     </a>
 </p>
-
-### Copyright (c) 2018-2020 Nexss.com
-
-Install from **Powershell**:  
-`Set-ExecutionPolicy Bypass -Scope Process -Force; iwr -useb nexss.com/installProgrammer | iex`
-
-If you are having errors about tls/ssl channel please run first:  
-`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
 
 ---
 
