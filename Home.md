@@ -59,4 +59,3 @@ For installing some of the compilers **Nexss Programmer** uses fantastic package
 
 ## Nexss Programmer GUI Preview
 
-![nexssProgrammerGUI](https://user-images.githubusercontent.com/53263666/72731842-c97f8e80-3b94-11ea-954a-23b541aa3ff7.png)
