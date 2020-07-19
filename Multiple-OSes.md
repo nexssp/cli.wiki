@@ -1,3 +1,47 @@
+# Implementation of the programming languages in Nexss Programmer
+
+Note: This is WIP version, however put more light on the subject.
+
+Here is the information about how to implement new languages or expand current config for other OSes.
+Please remember that if you are doing any changes to the languages configuration you need to recreate cache (once) by adding `--nocache` eg. `nexss myfile.go --nocache`. It will take a bit longer 
+
+All configurations of the languages, compilers are installed on demand so for example if you run command `nexss myfile.go` and compiler of the go language is not there Nexss Programmer will install it for You.
+
+The configuration files are in the folder `c:/Users/YourUsername/.nexss/languages/`
+Those files are written in JavaScript, however they are straight forward as need only to put different values on variables. We haven't use pure JSON as with this way it is more flexible.
+
+So for example after you run the first program in **go** there will be added new language folder **language_go.git** in this case. Every folder contains:
+
+- Folder **templates/** which of course contains templates for the language
+- File **nexss.php.errors.js** which contains error/solution definitions,
+- File **php.win32.nexss.config.js** definition of the Windows OS.
+
+Below can be defined but for now Nexss Programmer has defined only on Windows OS despite it's working also on **WSL - Windows Subsystem Linux**
+- File **php.linux.nexss.config.js** definition of the Linux OS.
+- File **php.darwin.nexss.config.js** definition of the Mac OS.
+
+## Implement Linux and MacOS
+
+Nexss Programmer is not prepared fully to work on Linux and MacOS however code is ready. You can implement it on your maschine manually.
+
+### Prepare environment
+
+Nexss Programmer uses **Powershell** to install some of the compilers. For now it will be like that until full implementation of Linux and/or MacOS is done. To Install Powershell on Linux:
+
+- [Install Powershell On Linux](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-linux?view=powershell-7)
+- [Install Powershell on MacOS](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-7)
+
+### Config files
+
+These should be straight forward as it takes some of the configuration from the Windows configuration files. Eg:
+
+Change **php.linux.nexss.config.js** and/or **php.darwin.nexss.config.js** accordingly.
+
+```js
+//To add example later
+```
+
+
 Nexss will be run on **all OSes**, However for now there is only support for** Windows OS**.
 
 Please consider donating to speed up process.
