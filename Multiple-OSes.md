@@ -12,7 +12,7 @@ Those files are written in JavaScript, however they are straight forward as need
 
 So for example after you run the first program in **go** there will be added new language folder **language_go.git** in this case. Every folder contains:
 
-- Folder **templates/** which of course contains templates for the language
+- Folder **templates/** which of course contains templates for the language, more here: <https://github.com/nexssp/cli/wiki/Files---Templates>
 - File **nexss.php.errors.js** which contains error/solution definitions, more here: <https://github.com/nexssp/cli/wiki/Errors-Solutions> 
 - File **php.win32.nexss.config.js** definition of the Windows OS.
 
