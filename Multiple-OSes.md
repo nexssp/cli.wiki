@@ -7,13 +7,13 @@ Please remember that if you are doing any changes to the languages configuration
 
 All configurations of the languages, compilers are installed on demand so for example if you run command `nexss myfile.go` and compiler of the go language is not there Nexss Programmer will install it for You.
 
-The configuration files are in the folder `c:/Users/YourUsername/.nexss/languages/`
+The configuration files are in the folder `c:/Users/YourUsername/.nexss/languages/` 
 Those files are written in JavaScript, however they are straight forward as need only to put different values on variables. We haven't use pure JSON as with this way it is more flexible.
 
 So for example after you run the first program in **go** there will be added new language folder **language_go.git** in this case. Every folder contains:
 
 - Folder **templates/** which of course contains templates for the language
-- File **nexss.php.errors.js** which contains error/solution definitions,
+- File **nexss.php.errors.js** which contains error/solution definitions, more here: <https://github.com/nexssp/cli/wiki/Errors-Solutions> 
 - File **php.win32.nexss.config.js** definition of the Windows OS.
 
 Below can be defined but for now Nexss Programmer has defined only on Windows OS despite it's working also on **WSL - Windows Subsystem Linux**
@@ -22,7 +22,7 @@ Below can be defined but for now Nexss Programmer has defined only on Windows OS
 
 ## Implement Linux and MacOS
 
-Nexss Programmer is not prepared fully to work on Linux and MacOS however code is ready. You can implement it on your maschine manually.
+Nexss Programmer is not prepared fully to work on Linux and MacOS however core code for Nexss Programmer is ready. You can implement it on your machine manually by configuring the Language files.
 
 ### Prepare environment
 
