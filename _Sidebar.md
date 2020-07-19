@@ -6,7 +6,7 @@
   - [Tutorials](Tutorials)
   - [Multiple OS'es](Multiple-OSes)
 - Nexss Programmer Parts
-  - [Files](Files)
+  - [Files / Templates](Files---Templates)
   - [Sequences](Sequences)
   - [New Projects](Projects)
   - [Data Validation](Data-Validation)
