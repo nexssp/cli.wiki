@@ -1,4 +1,4 @@
-Programming languages implemented in Nexss Programmer. Updated: 11 June 2020
+Programming languages implemented in Nexss Programmer. Updated: 20 July 2020
 ---
 | Language      		| File Extensions | URL | NexssP Project  								|
 | --------------------- |-----------------| ------------------------------------|----|
@@ -38,6 +38,7 @@ Programming languages implemented in Nexss Programmer. Updated: 11 June 2020
 | Python 3				| py			  | https://www.python.org				| Yes
 | R						| r				  | https://cran.r-project.org			| Yes
 | Racket				| rkt			  | https://racket-lang.org				| Yes
+| Raku				    | raku			  | https://raku.org				    | Yes
 | Ruby					| rb			  | https://www.ruby-lang.org			| Yes
 | Rust					| rs			  | https://www.rust-lang.org			| Yes
 | Scala					| scala			  | https://www.scala-lang.org			| Yes
