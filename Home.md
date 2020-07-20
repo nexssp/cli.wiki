@@ -21,8 +21,8 @@ Here are the main features video: https://www.youtube.com/watch?v=z5scbto_yOM
 For now Nexss Programmer works on all platforms, however all languages are implemented only on Windows.
 
 ### Links
-Code Repository: <https://github.com/nexssp/cli> (here)  
-Documentation: <https://github.com/nexssp/cli/wiki>  
+Code Repository: <https://github.com/nexssp/cli> 
+Documentation: <https://github.com/nexssp/cli/wiki> (here)  
 Video(3min): <https://www.youtube.com/watch?v=7WbnYyEnBNk>  
 Features Video: <https://www.youtube.com/watch?v=z5scbto_yOM>  
 Technologies Video: <https://www.youtube.com/watch?v=aUIcR7Qps-A>  
