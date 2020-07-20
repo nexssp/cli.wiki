@@ -34,9 +34,7 @@ Example command: `nexss Id`
 By default Nexss Programmer has some data filled in:
 - **start** - timestamp in millisecond
 - **cwd** - Current Working Directory - This is very handy, as many times you will be using different modules where cwd pointing just to the current directory (not module one).
-- **_** - contains array of parameters passed eg `nexss Id param1 param2` will have "_":["param1","param2"]
-
-![image](https://user-images.githubusercontent.com/53263666/73312782-de5dc100-4229-11ea-9e6e-6809b96cb1af.png)
+- **nexss** - contains nexss version
 
 ## Pipe Nexss Commands as well as others
 
@@ -83,7 +81,9 @@ nexss project new MyProject #should display among others 'Project 'MyProject' is
 cd MyProject
 nexss file add file1.js # should display file src/file1.js has been created
 nexss project info # should display information about project
+```
 ![image](https://user-images.githubusercontent.com/53263666/72833394-0d52c080-3c87-11ea-99fb-63f4bde0564b.png)
+```sh
 nexss . #run the whole project, now there is one file 
 cd .. # go to previous folder
 nexss MyProject  # nexss allow also run project by specyfying the folder and run the project inside
