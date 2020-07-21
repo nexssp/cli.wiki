@@ -13,7 +13,7 @@
 | Clojure             | clj             | https://clojure.org               | Yes            |
 | Coconut             | coco            | https://coconut-lang.org          | \* limited     |
 | Coffee Script       | coffee          | https://coffeescript.org          | Yes            |
-| Crystal             | cr              | https://crystal-lang.org/         | Yes     |
+| Crystal             | cr              | https://crystal-lang.org/         | Yes            |
 | D                   | d               | https://dlang.org                 | Yes            |
 | Dart                | dart            | https://dart.dev                  | Yes            |
 | Elixir              | exs             | https://elixir-lang.org           | Yes            |
@@ -30,8 +30,10 @@
 | Julia               | jl              | https://julialang.org             | Yes            |
 | Kotlin              | kts             | https://kotlinlang.org            | Yes            |
 | Lua                 | lua             | https://www.lua.org               | Yes            |
+| Nexss               | nexss           | https://www.nexss.com             | Yes            |
 | Nim                 | nim             | https://nim-lang.org              | Yes            |
 | NodeJS              | js              | https://nodejs.org                | Yes            |
+| Octave              | m               | https://octave.org                | Yes            |
 | Perl                | pl              | https://www.perl.org              | Yes            |
 | PHP                 | php             | https://www.php.net               | Yes            |
 | Powershell          | ps1             | https://www.microsoft.com         | Yes            |
