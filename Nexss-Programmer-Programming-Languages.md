@@ -13,7 +13,7 @@
 | Clojure             | clj             | https://clojure.org               | Yes            |
 | Coconut             | coco            | https://coconut-lang.org          | \* limited     |
 | Coffee Script       | coffee          | https://coffeescript.org          | Yes            |
-| Crystal             | cr              | https://crystal-lang.org/         | \* limited     |
+| Crystal             | cr              | https://crystal-lang.org/         | Yes     |
 | D                   | d               | https://dlang.org                 | Yes            |
 | Dart                | dart            | https://dart.dev                  | Yes            |
 | Elixir              | exs             | https://elixir-lang.org           | Yes            |
