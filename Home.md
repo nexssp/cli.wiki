@@ -7,6 +7,27 @@ Welcome to      ____
 Programmer Documentation - Final Free Student Version
 ```
 
+<p align="center">
+<b><a href="https://github.com/nexssp/cli/wiki/Concept-Overview">Overview</a></b> |
+<b><a href="https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages">List of Languages</a></b> |
+<b><a href="https://github.com/nexssp/cli/wiki/Quick-Start">Installation</a></b> |
+<b><a href="https://github.com/nexssp/cli/wiki">Documentation</a></b> |
+<b><a href="https://github.com/nexssp/cli/wiki/Tutorials">Tutorials</a></b>
+</p>
+
+<p align="center" >
+    <a href="https://github.com/nexssp/cli/blob/master/LICENSE">
+        <img src="https://img.shields.io/github/license/nexssp/cli?style=for-the-badge" alt="License" />
+    </a>
+    <a href="https://github.com/nexssp/cli">
+        <img src="https://img.shields.io/github/languages/code-size/nexssp/cli?style=for-the-badge" alt="Repository size" />
+    </a>
+    <a href="https://discord.gg/d9xjMEX">
+        <img src="https://img.shields.io/badge/CHAT-ON%20DISCORD-brightgreen?style=for-the-badge" alt="License" />
+    </a>
+</p>
+
+---
 ## Value Propositions
 - **Learning Tool** - Students can learn modern and old(history) of the languages and don't have to spend a lot of time finding out about how to install compilers - so Universities, Schools, Individuals - Self-learners etc. More people would start to like programming..
 - **Speed up producing** - Add new file to work with and start from predefined templates, each language have own repo and templates folder,
@@ -47,27 +68,6 @@ NOTE: _**Nexss Programmer DOES NOT need administrative rights**_ for your operat
 
 [Supported Languages:](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) Auto Hot Key, AutoIt, Bash, Basic, Batch, C, C++, C#, Clojure, Coconut, Coffee Script, Dart, Elixir, Erlang, Fortran, Go, Groovy, Haskell, Haxe, HTML, Java, JSON, Julia, Kotlin, Lua, Nexss, Nim, NodeJS, Perl, PHP, PowerShell, Pure Data, Python 3, R, Racket, Ruby, Rust, Scala, TCL/TK, Typescript, V, VBScript, Windows Scripting Host, Zig
 
-<p align="center">
-<b><a href="https://github.com/nexssp/cli/wiki/Concept-Overview">Overview</a></b> |
-<b><a href="https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages">List of Languages</a></b> |
-<b><a href="https://github.com/nexssp/cli/wiki/Quick-Start">Installation</a></b> |
-<b><a href="https://github.com/nexssp/cli/wiki">Documentation</a></b> |
-<b><a href="https://github.com/nexssp/cli/wiki/Tutorials">Tutorials</a></b>
-</p>
-
-<p align="center" >
-    <a href="https://github.com/nexssp/cli/blob/master/LICENSE">
-        <img src="https://img.shields.io/github/license/nexssp/cli?style=for-the-badge" alt="License" />
-    </a>
-    <a href="https://github.com/nexssp/cli">
-        <img src="https://img.shields.io/github/languages/code-size/nexssp/cli?style=for-the-badge" alt="Repository size" />
-    </a>
-    <a href="https://discord.gg/d9xjMEX">
-        <img src="https://img.shields.io/badge/CHAT-ON%20DISCORD-brightgreen?style=for-the-badge" alt="License" />
-    </a>
-</p>
-
----
 
 To the Nexss Framework we have implemented many programming languages and these programming languages are not maintained by Nexss so please contact the respective maintainers if you have any questions or issues. All websites with the contact information are listed on the [Nexss Programmer Programming Languages List](Nexss-Programmer-Programming-Languages) page.
 
