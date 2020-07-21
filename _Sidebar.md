@@ -5,6 +5,7 @@
   - [Cheat sheet](Cheat-sheet)
   - [Tutorials](Tutorials)
   - [Multiple OS'es](Multiple-OSes)
+  - [WSL](WSL-(Windows-Subsystem-Linux))
 - Nexss Programmer Parts
   - [Files / Templates](Files---Templates)
   - [Sequences](Sequences)
