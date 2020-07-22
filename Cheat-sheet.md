@@ -15,7 +15,7 @@ From version 2.1 there is new feature `--nxsDebug` which shows detailed informat
 nexss myfile.js --nxsDebug
 nexss myfile.nexss --nxsDebug
 nexss MyProject --nxsDebug
-nexss NyPRoject --nxsDebug=2 # different view of debugging
+nexss MyProject --nxsDebug=2 # different view of debugging
 nexss MyProject --nxsDebug=nodiff # will display data, not the changes of the data.
 ```
 ## nxsStop
