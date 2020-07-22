@@ -2,6 +2,7 @@
 
 | Language            | File Extensions | URL                               | NexssP Project |
 | ------------------- | --------------- | --------------------------------- | -------------- |
+| Ada                 | adb             | https://www.adacore.com           | \* limited     |
 | Auto Hot Key        | ahk             | https://www.autohotkey.com        | Yes            |
 | Auto It             | au3             | https://www.autoitscript.com      | Yes            |
 | Bash                | sh              | https://www.gnu.org/software/bash | Yes            |
