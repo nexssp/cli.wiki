@@ -1,4 +1,4 @@
-## Programming languages implemented in Nexss Programmer. Updated: 21 July 2020
+## Programming languages implemented in Nexss Programmer. Updated: 22 July 2020
 
 | Language            | File Extensions | URL                               | NexssP Project |
 | ------------------- | --------------- | --------------------------------- | -------------- |
