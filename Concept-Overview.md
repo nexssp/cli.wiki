@@ -1,7 +1,7 @@
 ## Compile and Run Program
-Now almost [50 programming languages](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) implemented.
+[50 programming languages](https://github.com/nexssp/cli/wiki/Nexss-Programmer-Programming-Languages) implemented.
 
-## Compile, execute programs from over 50 programming languages easy and fast
+## Compile, execute programs from 50 programming languages easy and fast
 
 This will install the compiler and run your program. 
 `nexss myprogram.php` or `nexss myprogram.js` # nexss myprogram.[language extension]
