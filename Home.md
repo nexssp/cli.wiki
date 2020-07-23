@@ -29,6 +29,9 @@ Programmer Documentation - Final Free Student Version
 
 ---
 ## Value Propositions
+
+more here: [Nexss Programmer Features](https://nexss.com/en/nexss-programmer-features.html)
+
 - **Learning Tool** - Students can learn modern and old(history) of the languages and don't have to spend a lot of time finding out about how to install compilers - so Universities, Schools, Individuals - Self-learners etc. More people would start to like programming..
 - **Speed up producing** - Add new file to work with and start from predefined templates, each language have own repo and templates folder,
 - **Speed up learning** - Error/Solution - has engine which parse the errors which can be specified in the Nexss Programmer's language file configuration, so display predefined solutions for particular error,
@@ -37,6 +40,8 @@ Here are the main features video: https://www.youtube.com/watch?v=z5scbto_yOM
 - **Nexss Programmer Projects/Packages** - One Project can run (for now in sequence) - many files or another Nexss Programmer Projects as one solution,
 - **New Scripting Language** - .nexss - Users can create own commands (Nexss Programmer Packages). Each command is a Nexss Programmer package and package can be one file or many files in different languages or combination of files and packages. To create new packages is for more advanced users but .nexss is for people who just want to make solution eg in the office. Example here: AutoPrint - https://nexss.com/en/easy-install-nexss-programmer.html (This example checks your emails for pdf attachments and if any of them contains word invoice it will automatically prints it. - how much time can be saved by 10 lines script)
 - **Build your own language**
+
+
 
 ### Notes
 For now Nexss Programmer works on all platforms, however all languages are implemented only on Windows.
