@@ -1,7 +1,5 @@
 Nexss PROGRAMMER also shows `possible solutions` to the issue you may come up during development. You can also configure your own errors solutions definitions (regexp or string) in the **\_nexss.yml** config file eg:
 
-![nexssProgrammer-errorSolutionExample](https://user-images.githubusercontent.com/53263666/72731826-bff62680-3b94-11ea-8113-568a56eea9c1.png)
-
 ### Syntax
 
 - **String** - any string to be matched - {"pattern":"solution"}
