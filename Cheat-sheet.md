@@ -5,7 +5,9 @@
 nexss --update master # latest version
 nexss --update 2.1
 nexss --update 2.0
-nexss myprogram.ext --nxsOnly # will run without input of Nexss Programmer, so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". 2.1.2+
+nexss myprogram.ext --nxsOnly # will run without input of Nexss Programmer, 
+so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". Nexss Programmer:  2.1.2+
+nxs program.ext # is the same as above so: nexss myprogram.ext --nxsOnly // Nexss Programmer: 2.1.2+
 ```
 
 ## Debug Run
