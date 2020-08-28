@@ -1,4 +1,4 @@
-Some of the languagages needs WSL (Windows Subsystem Linux), so you need to enable it maually otherwise Nexss Programmer will not allow to run programmes in those languages.
+Some of the languages needs WSL (Windows Subsystem Linux), so you need to enable it maually otherwise Nexss Programmer will not allow to run programmes in those languages.
 
 ## List of Languages which needs WSL
 
