@@ -1,3 +1,12 @@
+## Linux
+
+Please notice that for Linux not all languages are implemented. We have only tested the Ubuntu.
+
+**Linux installer**: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>
+
+
+## Windows
+
 Please run this command from **Powershell** (Best is version 6 but also 5 will work):
 
 Install from **Powershell**: 
