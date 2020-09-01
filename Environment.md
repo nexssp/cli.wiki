@@ -13,7 +13,7 @@ These are cached, so you need to --nocache flag to recreate cache.
 - **NEXSS_LANGUAGES_PATH** - C:\Users\\\<yourusername>\\.nexss\\**languages**
 - **NEXSS_PACKAGES_PATH** - C:\Users\\\<yourusername>\\.nexss\\**packages**
 - **NEXSS_CACHE_PATH** - C:\Users\\\<yourusername>\\.nexss\\**cache**
-- **NEXSS_PROCESS_PATH** - C:\Users\\\<yourusername>\\.nexss\\**process**
+- ~~**NEXSS_PROCESS_PATH** - C:\Users\\\<yourusername>\\.nexss\\**process**~~ - is not used since 2.1.3+
 - **NEXSS_PROJECTS_DB** - C:\Users\\\<yourusername>\\.nexss\\**projects.json**
 - **NEXSS_APPS_PATH** = - C:\Users\\\<yourusername>\\**.nexssApps\\** - Nexss Programmer related apps (when scoop don't have manifest for it) - all apps are keep in one place.
 - **NEXSS_SRC_PATH** - C:\Users\\\<yourusername>\\**.nexssCli\\** - Nexss Programmer source path (main engine)
