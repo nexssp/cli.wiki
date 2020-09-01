@@ -1,6 +1,6 @@
 # Implementation of the programming languages in Nexss Programmer
 
-Nexss Programmer has now also installer for Linux. See: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>
+Nexss Programmer has now also installer for **Linux**. See: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>
 
 Note: This is WIP version, however put more light on the subject.
 
