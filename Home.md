@@ -41,11 +41,6 @@ Here are the main features video: https://www.youtube.com/watch?v=z5scbto_yOM
 - **New Scripting Language** - .nexss - Users can create own commands (Nexss Programmer Packages). Each command is a Nexss Programmer package and package can be one file or many files in different languages or combination of files and packages. To create new packages is for more advanced users but .nexss is for people who just want to make solution eg in the office. Example here: AutoPrint - https://nexss.com/en/easy-install-nexss-programmer.html (This example checks your emails for pdf attachments and if any of them contains word invoice it will automatically prints it. - how much time can be saved by 10 lines script)
 - **Build your own language**
 
-
-
-### Notes
-For now Nexss Programmer works on all platforms, however all languages are implemented only on Windows.
-
 ### Links
 Code Repository: <https://github.com/nexssp/cli> 
 Documentation: <https://github.com/nexssp/cli/wiki> (here)  
@@ -58,13 +53,6 @@ Install from **Powershell**:
 
 If you are having errors about tls/ssl channel please run first:  
 `[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
-
-```sh
-# Switch between Nexss Programmer versions
-nexss --update master # latest version
-nexss --update 2.1
-nexss --update 2.0
-```
 
 **Nexss Programmer Presentation** (Youtube video):  
 [![Nexss Programmer Presentation](https://img.youtube.com/vi/vs2tXMrZzzs/0.jpg)](https://www.youtube.com/watch?v=vs2tXMrZzzs)
