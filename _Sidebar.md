@@ -3,7 +3,7 @@
   - [Overview](Concept-Overview)
   - [Quick Start](Quick-Start)
   - [Cheat sheet](Cheat-sheet)
-  - [.nexss](Nexss-Files))
+  - [.nexss](Nexss-Files)
   - [Tutorials](Tutorials)
   - [Multiple OS'es](Multiple-OSes)
   - [WSL](WSL-(Windows-Subsystem-Linux))
