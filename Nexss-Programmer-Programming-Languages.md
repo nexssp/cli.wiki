@@ -1,4 +1,4 @@
-## Programming languages implemented in Nexss Programmer. Updated: 22 July 2020
+## Programming languages implemented in Nexss Programmer. Updated: **05 September 2020**
 
 | Language            | File Extensions | URL                               | NexssP Project |
 | ------------------- | --------------- | --------------------------------- | -------------- |
@@ -46,6 +46,7 @@
 | Ruby                | rb              | https://www.ruby-lang.org         | Yes            |
 | Rust                | rs              | https://www.rust-lang.org         | Yes            |
 | Scala               | scala           | https://www.scala-lang.org        | Yes            |
+| Swift               | swift           | https://developer.apple.com/swift | Yes            |
 | TCL/TK              | tcl             | https://www.tcl.tk                | Yes            |
 | TypeScript          | ts              | https://www.typescriptlang.org    | Yes            |
 | V                   | v               | https://vlang.io/                 | \* limited     |
