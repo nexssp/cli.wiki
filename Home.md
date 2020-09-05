@@ -4,7 +4,7 @@ Welcome to      ____
 |  ``..      | |______           ``..''              .''                .''
 |      ``..  | |                 ..'`..           ..'                ..'
 |          ``| |___________  ..''      ``.. ....''             ....''
-Programmer Documentation - Final Free Student Version
+Programmer Documentation
 ```
 
 <p align="center">
