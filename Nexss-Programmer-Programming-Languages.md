@@ -53,3 +53,5 @@
 | VBScript            | vbs             |                                   | \* limited     |       |     |
 | Windows Script Host | wsf             |                                   | \* limited     |       |     |
 | Zig                 | zig             | https://ziglang.org               | \* limited     |       |     |
+
+***limited** - The templates don't contain standard Nexss Programmer language templates - default.ext and helloWorld.ext. So it might take bit more time to iplement them in the Nexss Programmer and compose them with different langauges. We are working on them.
