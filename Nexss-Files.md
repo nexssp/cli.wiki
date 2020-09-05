@@ -1,4 +1,4 @@
-Nexss Programmer's files **.nexss** allow to run _Nexss Programmer_ packages or any file through `files` and not use `_nexss.yml`. In many cases this can be much better solution. You can also use them to develop _Nexss Programmer_ sequences etc. They behave like another programming language in the _Nexss Programmer_.
+Nexss Programmer's files **.nexss** allow to run _Nexss Programmer_ packages or any file through `files` and not use `_nexss.yml`. In many cases this can be much better solution. You can also use them to develop _Nexss Programmer_ sequences etc. **They behave like another programming language in the _Nexss Programmer_**.
 
 ## Syntax
 
