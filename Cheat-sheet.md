@@ -1,10 +1,22 @@
 ## Version Change
 
 ```sh
-# Switch between Nexss Programmer versions
-nexss --update master # latest version
-nexss --update 2.1
-nexss --update 2.0
+# install
+npm install @nexssp/cli -g # installs Nexss Programmer
+
+# run packages/commands
+nexss Id # runs Id package from /.nexss/packages/Id
+nexss Debug # runs Debug package from ./.nexss/packages
+
+# projects
+
+
+# test
+nexss test # displays available tests. If you are in the project it will look at the test folder of the project. If you want to run "global" tests for nexss programmer itself go to the any folder which is not a Nexss Programmer project and run 'nexss test' again.
+nexss test languages # This is a long time taking command. It will install all compilers and test the languages by default and helloWorld templates to make sure everything works.
+
+
+
 nexss myprogram.ext --nxsOnly # will run without input of Nexss Programmer, 
 so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". Nexss Programmer:  2.1.2+
 nxs program.ext # is the same as above so: nexss myprogram.ext --nxsOnly // Nexss Programmer: 2.1.2+
