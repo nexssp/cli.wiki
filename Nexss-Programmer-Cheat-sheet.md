@@ -4,9 +4,15 @@
 # install
 npm install @nexssp/cli -g # installs Nexss Programmer
 
-# run packages/commands
-nexss Id # runs Id package from /.nexss/packages/Id
-nexss Debug # runs Debug package from ./.nexss/packages
+# run packages/commands folder .nexss/packages
+nexss Id # runs Id package from .nexss/packages/Id
+nexss Id help # shows help for Id package
+# below adds Debug package to the project AND copy package 
+# to the project so you can customize it for your needs
+nexss pkg add Id --copyPackage --saveNexss  --forceNexss  
+
+nexss Id  # it will add command
+
 
 # projects
 
