@@ -1,5 +1,3 @@
-## Version Change
-
 ```sh
 # install
 npm install @nexssp/cli -g # installs Nexss Programmer
@@ -10,18 +8,6 @@ nexss Id help # shows help for Id package
 # below adds Debug package to the project AND copy package 
 # to the project so you can customize it for your needs
 nexss pkg add Id --copyPackage --saveNexss  --forceNexss  
-
-nexss Id  # it will add command
-
-
-# projects
-
-
-# test
-nexss test # displays available tests. If you are in the project it will look at the test folder of the project. If you want to run "global" tests for nexss programmer itself go to the any folder which is not a Nexss Programmer project and run 'nexss test' again.
-nexss test languages # This is a long time taking command. It will install all compilers and test the languages by default and helloWorld templates to make sure everything works.
-
-
 
 nexss myprogram.ext --nxsOnly # will run without input of Nexss Programmer, 
 so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". Nexss Programmer:  2.1.2+
@@ -158,6 +144,10 @@ nexss config get --json --select sequences # for now the select only works with 
 # for --select only JSON works for now.
 nexss config get --configPath c:/Users/mapoart/.nexss/packages/Nexss/Test/Sequences --select sequences --json
 ```
+# Test
+nexss test # displays available tests. If you are in the project it will look at the test folder of the project. If you want to run "global" tests for nexss programmer itself go to the any folder which is not a Nexss Programmer project and run 'nexss test' again.
+nexss test languages # This is a long time taking command. It will install all compilers and test the languages by default and helloWorld templates to make sure everything works.
+
 
 
 ## Messages and Errors
