@@ -1,6 +1,32 @@
-# Implementation of the programming languages in Nexss Programmer
+## Implementation of the programming languages in Nexss Programmer
 
-Nexss Programmer has now also installer for **Linux**. See: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>
+~~Nexss Programmer has now also installer for **Linux**. See: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>~~
+```sh
+npm i @nexssp/cli -g # installs package globally
+```
+### Different linux distributions
+From version 2.1.12+ you can now write configuration for separate distributions. For example below linux configuration handling 3 distributions for PHP (Oracle Linux, Ubuntu and Alpine):
+
+```js
+// If statement must be here for older versions nexss <2.1.12
+if (require("fs").existsSync(`${process.env.NEXSS_SRC_PATH}/lib/osys.js`)) {
+  const dist = require(`${process.env.NEXSS_SRC_PATH}/lib/osys`).dist;
+  switch (dist()) {
+    case "Oracle":
+    case "Oracle Linux Server":
+      languageConfig.compilers.php7.install = "microdnf install php";
+      languageConfig.languagePackageManagers.composer.installation =
+        "microdnf update && microdnf install curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer";
+      break;
+    case "Alpine Linux":
+      languageConfig.compilers.php7.install = "apk add php php7-json";
+      languageConfig.languagePackageManagers.composer.installation =
+        "apk update && apk install curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer";
+      break;
+  }
+}
+```
+
 
 Note: This is WIP version, however put more light on the subject.
 
