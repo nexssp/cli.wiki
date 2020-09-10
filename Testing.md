@@ -1,6 +1,14 @@
-You can easy add testing to your incoming data by flag `--test`
+## Test nexss Programmer
 
-`nexss myfile.js --test` 
+```sh
+nexss test all --onlyErrors # will only display errors, 
+# please notice that on error testing there will be showing errors from Nexss Programmer, but that's ok.
+```
+
+## Test your project
+You can easy add testing to your incoming data by flag `--nxsTest`
+
+`nexss myfile.js --nxsTest`  # --nxsTest is from 2.1.13+, older versions --test
 
 This will add some extra tests:
 
