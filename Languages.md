@@ -28,7 +28,7 @@ Also the easier method is to add `nexss-compiler: ` to your program (no need to 
 
 eg. in python file add to the top of your page
 ```py
-# nexss-compiler: blender --background -noaudio
+# nexss-compiler: blender -E CYCLES --background -noaudio
 ```
 ## Change compiler through command line
 ```sh
