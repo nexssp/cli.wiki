@@ -12,7 +12,6 @@ OR you can use _**platform specific**_ ones like that:
 
 ```yml
 name: ToText
-author: Marcin Polak mapoart@gmail.com
 files:
   - name: src/toTxt.js
 commands:
