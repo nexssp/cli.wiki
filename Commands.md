@@ -8,6 +8,21 @@ commands:
   - name: init
     command: npm install
 ```
+OR you can use platform specific ones like that:
+
+```yml
+name: FS/Find
+files:
+  - name: find.js
+commands:
+  win32:
+    - name: init
+      command: scoop install ripgrep
+  linux:
+    - name: init
+      command: apt-get install -y ripgrep
+
+```
 
 ## init command
 
