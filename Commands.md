@@ -8,7 +8,7 @@ commands:
   - name: init
     command: npm install
 ```
-OR you can use platform specific ones like that:
+OR you can use _**platform specific**_ ones like that:
 
 ```yml
 name: FS/Find
@@ -21,8 +21,14 @@ commands:
   linux:
     - name: init
       command: apt-get install -y ripgrep
+  darwin: # MacOS
+    - name: init
+      command: brew install ripgrep
+
 
 ```
+if You need to make code platform specific you can consider use [@nexssp/os](https://www.npmjs.com/package/@nexssp/os)
+
 
 ## init command
 
