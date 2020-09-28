@@ -1,7 +1,16 @@
 ```sh
 # install
 npm install @nexssp/cli -g # installs Nexss Programmer
+```
+# Quick/Helper functions (-)
+Nexss programmer has some quick functions which helps during development of Nexss Programmer packages but not only..
+- **-help** list of quick functions / nexss -help   
+![image](https://user-images.githubusercontent.com/8799218/94475191-047b9c80-01cf-11eb-8218-2a72fb4cc1b3.png)  
+- **-env**  
+![image](https://user-images.githubusercontent.com/8799218/94474629-33ddd980-01ce-11eb-9094-7fc52d712517.png)  
 
+
+```sh
 # run packages/commands folder .nexss/packages
 nexss Id # runs Id package from .nexss/packages/Id
 nexss Id help # shows help for Id package
@@ -10,7 +19,7 @@ nexss Id help # shows help for Id package
 nexss pkg add Id --copyPackage --saveNexss  --forceNexss  
 
 nexss myprogram.ext --nxsOnly # will run without input of Nexss Programmer, 
-so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". Nexss Programmer:  2.1.2+
+# so if you wish take input from the user and not use defaults of Nexss Programmer Project like "cwd", "start", "nexss". Nexss Programmer:  2.1.2+
 nxs program.ext # is the same as above so: nexss myprogram.ext --nxsOnly // Nexss Programmer: 2.1.2+
 ```
 
