@@ -10,7 +10,7 @@ npm i @nexssp/cli -g
 ### Linux
 
 ~~Please notice that for Linux not all languages are implemented. We have only tested the Ubuntu.~~
-- We are now on testing: _**Alpine, Amazon Linux, Arch, CentOS, Debian, Fedora, Mint, openSuse, Oracle Linux, Ubuntu**_..
+- We are now on testing Nexss Programmer on: _**Alpine, Amazon Linux, Arch, CentOS, Debian, Fedora, Mint, openSuse, Oracle Linux, Ubuntu**_..
 
 **Linux installer**: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>
 
