@@ -1,8 +1,20 @@
+## Install
 ```sh
-# install
 npm install @nexssp/cli -g # installs Nexss Programmer
 ```
-# Quick/Helper functions (-)
+
+## Run different Nexss Progremmer envs (different languages/packages/defaults etc)
+Nexss Programmer has special env variable which can be changed to work with different environment, cache etc.
+
+### Powershell
+```ps1
+$env:NEXSS_HOME_PATH = "C:/Users/mapoart/.nexssSomethingElse/"
+nexss -env --nocache # This page will confirm that env has been changed.
+[System.Environment]::SetEnvironmentVariable('NEXSS_HOME_PATH','C:/Users/mapoart/.nexssSomethingElse/',[System.EnvironmentVariableTarget]::User)
+```
+
+
+## Quick/Helper functions (-)
 Nexss programmer has some quick functions which helps during development of Nexss Programmer packages but not only..
 - **-help** list of quick functions / nexss -help   
 ![image](https://user-images.githubusercontent.com/8799218/94475191-047b9c80-01cf-11eb-8218-2a72fb4cc1b3.png)  
