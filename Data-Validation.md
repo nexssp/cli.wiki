@@ -1,4 +1,4 @@
-Nexss Programmer passing data between programs nad modules/packages in JSON format. Each module can receive and send messages to another one. You can validate data by setup project and use config file as below.
+Nexss Programmer passing data between programs and modules/packages in JSON format. Each module can receive and send messages to another one. You can validate data by setup project and use config file as below.
 
 See available validation possibilities by command `nexss --dev-validation`. **works only from 2.1.1+**
 
