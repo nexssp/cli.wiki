@@ -42,7 +42,7 @@ Please remember that if you are doing any changes to the languages configuration
 
 All configurations of the languages, compilers are installed on demand so for example if you run command `nexss myfile.go` and compiler of the go language is not there Nexss Programmer will install it for You.
 
-The configuration files are in the folder `c:/Users/YourUsername/.nexss/languages/` 
+The configuration files for the languages are in the folder `c:/Users/YourUsername/.nexss/languages/` 
 Those files are written in JavaScript, however they are straight forward as need only to put different values on variables. We haven't use pure JSON as with this way it is more flexible.
 
 So for example after you run the first program in **go** there will be added new language folder **language_go.git** in this case. Every folder contains:
