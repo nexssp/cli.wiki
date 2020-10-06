@@ -1,5 +1,5 @@
 - [Home](https://github.com/nexssp/cli/wiki)
-- Getting Started2
+- Getting Started
   - [Overview](Concept-Overview)
   - [Quick Start](Quick-Start)
   - [Cheat sheet](Nexss-Programmer-Cheat-sheet)
