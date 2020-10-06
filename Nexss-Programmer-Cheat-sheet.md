@@ -21,12 +21,12 @@ It has predefined constants which can be used in whole system.
 ```js
 fs, path, child_process (The same on NodeJS.)
 
-console.log(distroName); // eg. Alpine Linux
-console.log(distroVersion); // eg. 3.12.xb (string)
-console.log(distroTag1); // eg. ALPINE3
-console.log(distroTag2); // eg. ALPINE
-
-console.log(mem); // eg. 24670208
+console.log(process.distroName); // eg. Alpine Linux
+console.log(process.distroVersion); // eg. 3.12.xb (string)
+console.log(process.distroTag1); // eg. ALPINE3
+console.log(process.distroTag2); // eg. ALPINE
+console.log(process.distroSudo)
+console.log(process.mem); // eg. 24670208
 
 
 ```
