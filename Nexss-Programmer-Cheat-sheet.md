@@ -19,7 +19,7 @@ In the Nexss Programmer the constants can be set by `nConst("MY_CONSTANT","my va
 It has predefined constants which can be used in whole system.
 
 ```js
-fs, path, child_process
+fs, path, child_process (The same on NodeJS.)
 
 console.log(distroName); // eg. Alpine Linux
 console.log(distroVersion); // eg. 3.12.xb (string)
