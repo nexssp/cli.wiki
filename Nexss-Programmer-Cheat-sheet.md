@@ -13,6 +13,23 @@ nexss -env --nocache # This page will confirm that env has been changed.
 [System.Environment]::SetEnvironmentVariable('NEXSS_HOME_PATH','C:/Users/mapoart/.nexssSomethingElse/',[System.EnvironmentVariableTarget]::User)
 ```
 
+### Constants
+
+In the Nexss Programmer the constants can be set by `nConst("MY_CONSTANT","my value of the constant which cannot be changed.")`;
+It has predefined constants which can be used in whole system.
+
+```js
+fs, path, child_process
+
+console.log(distroName); // eg. Alpine Linux
+console.log(distroVersion); // eg. 3.12.xb (string)
+console.log(distroTag1); // eg. ALPINE3
+console.log(distroTag2); // eg. ALPINE
+
+console.log(mem); // eg. 24670208
+
+
+```
 
 ## Quick/Helper functions (-)
 Nexss programmer has some quick functions which helps during development of Nexss Programmer packages but not only..
