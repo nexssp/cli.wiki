@@ -19,3 +19,18 @@ cd ${process.env.NEXSS_APPS_PATH}/vlang
 make.bat
 nexss System/Env/EnsurePath --EnvPathAdd=${process.env.NEXSS_APPS_PATH}/vlang`,
 ```
+
+## Stream structure
+
+```js
+self.push({
+  display: chunk.display,
+  command: nexssCommand,
+  from: "transform-nexss",
+  stream: "stop",
+  reason: reason ? reason : "reason not specified",
+  status: "end",
+  data,
+  command: process.nexssCMD,
+});
+```
