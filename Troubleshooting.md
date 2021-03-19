@@ -1,3 +1,9 @@
+## Packages Installation
+
+If there are issues with the packages like:
+
+`pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.`, please make sure that all packages are installed properly by running command: `nexss pkg init`, which installs all packages with the Third party packages.
+
 ## Powershell parameters vs _nexss.yml inside parameters
 
 inside _nexss.yml we do not use " for parameters eg:
@@ -22,8 +28,6 @@ nexss src/my.jl --debug # you should see:waiting for  julia src\my.jl --debug
 # cmd /c where julia # will search which compiler (in this case julia) is used.
 
 ```
-
-
 ## Nexss Command issues
 
 ERROR: Could not find 'nexss' script in 'bin' folder, aborting...
