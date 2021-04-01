@@ -36,5 +36,5 @@ fi
 ```sh
 cdw() { cd "$(wslpath "$1")"; }
 myFolder="c:\\windows\\system32\\"
-cwd $myFolder # Will translate change dir without errors "not found"
+cdw $myFolder # Will translate change dir without errors "not found"
 ```
