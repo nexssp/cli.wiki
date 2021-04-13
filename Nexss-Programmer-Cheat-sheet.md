@@ -1,6 +1,9 @@
 ## Install
 ```sh
-npm install @nexssp/cli -g # installs Nexss Programmer
+nexss program.r
+nexss program.[any extension]
+npx nexss program.r # without installing nexss
+nexss file add my.rs --edit # Will open list of templates for particular language, install editor (if not exists) and open file for editing. 
 ```
 
 ## Run different Nexss Progremmer envs (different languages/packages/defaults etc)
