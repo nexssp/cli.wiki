@@ -1,4 +1,13 @@
 ## Create and Edit files
+
+Editors are installed automatically by the Nexss Programmer.
+
+- atom
+- nodepad++
+- VSCodium (free vscode)
+
+You can add more by edit file in the Nexss Programmer sources: `<Nexss Programmer Source>nexss-edit\editors.js`
+
 ```
 nexss file add my.rs --edit # it will create file from the selected template and open specified editor
 nexss edit my.rs # will open editor for this file.
