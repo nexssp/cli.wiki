@@ -21,6 +21,7 @@
   - [Server](Server)
   - [Cache](Cache)
   - [Environment](Environment)
+  - [Edit / Fav Editor](Nexss-Programmer-Edit)
   - [Testing](Nexss-Programmer-Testing)
 - Development of Packages/Projects
   - [Debugging](Debugging)
