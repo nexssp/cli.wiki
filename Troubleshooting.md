@@ -1,3 +1,10 @@
+## Encoding issues on Piping
+example: `nexss https://nexss.com > nexss.html`. nexss works ok, however file is written wrong. You can display also result by `nexss https://nexss.com | Write`.
+
+```sh
+$OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::UTF8
+```
+
 ## Packages Installation
 
 If there are issues with the packages like:
