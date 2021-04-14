@@ -1,7 +1,8 @@
-## Encoding issues on Piping
+## Encoding issues on Piping (Powershell)
+
 example: `nexss https://nexss.com > nexss.html`. nexss works ok, however file is written wrong. You can display also result by `nexss https://nexss.com | Write`.
 
-```sh
+```ps1
 $OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::UTF8
 ```
 
