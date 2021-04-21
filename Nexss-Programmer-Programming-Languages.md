@@ -55,4 +55,4 @@
 | Windows Script Host | wsf             |                                   | \* limited     | No    |     | Yes |
 | Zig                 | zig             | https://ziglang.org               | \* limited     |       |     | Yes |
 
-**\*limited** - The templates don't contain standard Nexss Programmer language templates - default.ext and helloWorld.ext. So it might take bit more time to implement them in the Nexss Programmer and compose them with different langauges. We are working on them.
+**\*limited** - The templates for these languages don't contain standard Nexss Programmer language templates - default.ext and helloWorld.ext. The **limited** language can be compiled however it might take bit more time to implement them in the Nexss Programmer and compose them with different languages. We are working on them.
