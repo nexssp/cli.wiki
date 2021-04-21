@@ -27,10 +27,10 @@
 | HTML                | html            |                                   | -              |       |     | Yes |
 | Hy                  | hy              | https://docs.hylang.org           | \* limited     |       |     | Yes |
 | Java                | java            | https://www.java.com              | Yes            |       |     | Yes |
-| JSON                | json            | https://livescript.net            | Yes            | Yes   |     | Yes |
+| JSON                | json            | https://www.json.org              | Yes            | Yes   |     | Yes |
 | Julia               | jl              | https://julialang.org             | Yes            | Yes   |     | Yes |
 | Kotlin              | kts             | https://kotlinlang.org            | Yes            | Yes   |     | Yes |
-| Livescript          | ls              | https://www.json.org              | Yes            | Yes   |     | Yes |
+| Livescript          | ls              | https://livescript.net            | Yes            | Yes   |     | Yes |
 | Lua                 | lua             | https://www.lua.org               | Yes            | Yes   |     | Yes |
 | Nexss               | nexss           | https://www.nexss.com             | Yes            | Yes   |     | Yes |
 | Nim                 | nim             | https://nim-lang.org              | Yes            | Yes   |     | Yes |
