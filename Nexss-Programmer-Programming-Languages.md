@@ -1,4 +1,4 @@
-## Programming languages implemented in Nexss Programmer. Updated: **07 September 2020**
+## Programming languages implemented in Nexss Programmer. Updated: **21 April 2021**
 
 | Language            | File Extensions | URL                               | NexssP Project | Linux | Mac | Win |
 | ------------------- | --------------- | --------------------------------- | -------------- | ----- | --- | --- |
@@ -27,9 +27,10 @@
 | HTML                | html            |                                   | -              |       |     | Yes |
 | Hy                  | hy              | https://docs.hylang.org           | \* limited     |       |     | Yes |
 | Java                | java            | https://www.java.com              | Yes            |       |     | Yes |
-| JSON                | json            | https://www.json.org              | Yes            | Yes   |     | Yes |
+| JSON                | json            | https://livescript.net            | Yes            | Yes   |     | Yes |
 | Julia               | jl              | https://julialang.org             | Yes            | Yes   |     | Yes |
 | Kotlin              | kts             | https://kotlinlang.org            | Yes            | Yes   |     | Yes |
+| Livescript          | ls              | https://www.json.org              | Yes            | Yes   |     | Yes |
 | Lua                 | lua             | https://www.lua.org               | Yes            | Yes   |     | Yes |
 | Nexss               | nexss           | https://www.nexss.com             | Yes            | Yes   |     | Yes |
 | Nim                 | nim             | https://nim-lang.org              | Yes            | Yes   |     | Yes |
