@@ -7,7 +7,7 @@ They are downloaded on demand so if you add new file `nexss file add my.[extensi
 
 Templates for each language are located: **c:/Users/\<yourusername\>/.nexss/languages/\<language\>/templates**.
 
-Each template may need extra operations, files and this can be configured per template. More about [Templates Extra Configuration](https://github.com/nexssp/cli/wiki/Files#file-templates---languages-configuration)
+Each template may need extra operations, files and this can be configured per template. More about [Templates Extra Configuration](https://github.com/nexssp/cli/wiki/Files---Templates#file-templates---languages-configuration)
 
 ## Set default compiler, builder or package manager
 
