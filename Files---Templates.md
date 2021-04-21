@@ -53,7 +53,7 @@ const config = {
 
 ## Writing own Templates - Default and HelloWorld
 
-Nexss Programmer uses JSON as interchange format between languages. There are to main templates which every programming language in the system needs to have: Default and HelloWorld.
+Nexss Programmer uses JSON as interchange format between languages. To use fully Nexss Programmer features like Nexss Programmer projects programming language needs to have: Default and HelloWorld. (Most of the Nexss Programmer's languages already have implemented)
 
 - Default - Just passing data and adding extra item in JSON "test" with value of "test"
 - Hello World - Adding field HelloFrom<Language here>: Version of the language
