@@ -33,7 +33,7 @@ Programmer Documentation
 more here: [Nexss Programmer Features](https://nexss.com/en/nexss-programmer-features.html)
 
 - **Learning Tool** - Students can learn modern and old(history) of the languages and don't have to spend a lot of time finding out about how to install compilers - so Universities, Schools, Individuals - Self-learners etc. More people would start to like programming..
-- **Speed up producing** - Add new file to work with and start from predefined templates, each language have own repo and templates folder,
+- **Speed up producing** - Compile program from any programming language quickly and easily. Add new file to work with and start from predefined templates, each language have own repo and templates folder,
 - **Speed up learning** - Error/Solution - has engine which parse the errors which can be specified in the Nexss Programmer's language file configuration, so display predefined solutions for particular error,
 - **Automation tool** - allows you to run programs in sequence in different programming languages and also pass variables to the next step (for now there is not implemented easy distributed solution),
 Here are the main features video: https://www.youtube.com/watch?v=z5scbto_yOM
