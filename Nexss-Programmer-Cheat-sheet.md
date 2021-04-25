@@ -1,13 +1,20 @@
-## Install
+## Start
 ```sh
 nexss program.r
 nexss program.[any extension]
 npx nexss program.r # without installing nexss
 nexss file add my.rs --edit # Will open list of templates for particular language, install editor (if not exists) and open file for editing. 
+
+nexss php run "print('x');" # 2.2.37+
+nexss py run "print('x')"  # 2.2.37+
 ```
 ## Cache
 
 Nexss Programmer keep cache from the language configurations for efficiency. Use `nexss cache rebuild` (2.2.38+) to rebuild cache.
+
+```sh
+nexss cache rebuild # 2.2.38+
+```
 
 ## Run different Nexss Programmer envs (different languages/packages/defaults etc)
 Nexss Programmer has special env variable which can be changed to work with different environment, cache etc.
