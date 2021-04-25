@@ -1,5 +1,7 @@
 List of all available languages: [Nexss Programmer's Programming Languages List](Nexss-Programmer-Programming-Languages)
 
+Note: Use `nexss cache rebuild` (2.2.38+) to rebuild cache while developing languages (also there is an option `--nocache`).
+
 Languages configuration are in the **c:/Users/\<yourusername\>/.nexss/languages/**  
 To see exact path for configuration for particular language write: `nexss php info` OR `nexss php config` (nexss [extension] info|config)
 
