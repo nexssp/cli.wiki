@@ -5,33 +5,48 @@
 npm i @nexssp/cli -g # installs package globally
 ```
 ### Different linux distributions
-From version 2.1.12+ you can now write configuration for separate distributions. For example below linux configuration handling 3 distributions for PHP (Oracle Linux, Ubuntu and Alpine):
+Please see below for example how multiple distributions are handled in the linux configuration. The configuration are generated and saved in to the cache. (**SUDO **- is also stored in cache as cache is per user. So root has own cache folder in the home directory.)
 
 ```js
-// If statement must be here for older versions nexss <2.1.12
-if (require("fs").existsSync(`${process.env.NEXSS_SRC_PATH}/lib/osys.js`)) {
-  const dist = require(`${process.env.NEXSS_SRC_PATH}/lib/osys`).dist;
-  const distName = dist();
-  switch (distName) {
-    case "Oracle":
-    case "Oracle Linux Server":
-      languageConfig.compilers.php7.install = "microdnf install php";
-      languageConfig.languagePackageManagers.composer.installation =
-        "microdnf update && microdnf install curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer";
-      break;
-    case "Alpine Linux":
-      languageConfig.compilers.php7.install = "apk add php php7-json";
-      languageConfig.languagePackageManagers.composer.installation =
-        "apk update && apk install curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer";
-      break;
-  }
+const distName = process.distro;
+// TODO: Later to cleanup this config file !!
+switch (distName) {
+  case process.distros.ORACLE:
+    //if here for older versions of nexssp
+    const distVersion = process.distroVersion * 1; // *1 converts to number
+    if (distVersion >= 8) {
+      // TODO: recognize the slim version
+      compilerConfig.install = `${sudo}dnf update -y && ${sudo}dnf install -y oracle-epel-release* && ${sudo}dnf install -y php php-json php-pdo php-intl`;
+      languageConfig.languagePackageManagers.composer.installation = `${sudo}dnf update -y && ${sudo}dnf install -y curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer`;
+    } else {
+      compilerConfig.install = `${sudo}yum update -y && ${sudo}yum install -y oracle-epel-release* && ${sudo}yum install -y php php-json php-imap php-pdo php-intl`;
+      languageConfig.languagePackageManagers.composer.installation = `${sudo}yum update -y && ${sudo}yum install -y curl && curl -s https://getcomposer.org/installer | php && mv composer.phar /usr/local/bin/composer`;
+    }
 
-  languageConfig.dist = distName;
-} else {
-  languageConfig.dist = "Ubuntu";
+    break;
+  case process.distros.ALPINE:
+    compilerConfig.install = `${sudo}apk add php php7-json php-imap`;
+    break;
+  case process.distros.ARCH:
+    compilerConfig.install = `${sudo}pacman -Sy --noconfirm php php-imap`;
+    break;
+  case process.distros.FEDORA:
+    compilerConfig.install = `${sudo}dnf install -y php php-json`;
+    break;
+  case process.distros.CENTOS:
+    compilerConfig.install = `${sudo}yum install -y epel-release* && yum install -y php php-json php-imap`;
+    break;
+  case process.distros.SUSE_LEAP:
+  case process.distros.SUSE_TUMBLEWEED:
+    compilerConfig.install = `${sudo}zypper -n install php7 php7-json`;
+    break;
+  case process.distros.AMAZON:
+  case process.distros.AMAZON_AMI:
+  case process.distros.RHEL:
+    compilerConfig.install = `${sudo}yum install -y php php-json php-imap`;
+    break;
+  default:
 }
-
-If there is no setup default will be Ubuntu if linux configuration is set.
 ```
 
 
