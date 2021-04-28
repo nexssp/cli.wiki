@@ -53,7 +53,7 @@ switch (distName) {
 Note: This is WIP version, however put more light on the subject.
 
 Here is the information about how to implement new languages or expand current config for other OSes.
-Please remember that if you are doing any changes to the languages configuration you need to recreate cache (once) by adding `--nocache` eg. `nexss myfile.go --nocache`. It will take a bit longer 
+Please remember that if you are doing any changes to the languages configuration you need to recreate cache (once) by adding `--nocache` eg. `nexss myfile.go --nocache`. It will take a bit longer. Also `nexss cache rebuild` (2.2.37+)
 
 All configurations of the languages, compilers are installed on demand so for example if you run command `nexss myfile.go` and compiler of the go language is not there Nexss Programmer will install it for You.
 
