@@ -14,9 +14,11 @@ input:
   - name: _imap_username
     validate:
       - type: required
+        message: Some custom validation message
   - name: _imap_password
     validate:
       - type: required
+
 output:
   - name: emailTotal
     validate:
