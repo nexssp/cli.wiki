@@ -14,7 +14,7 @@ input:
   - name: _imap_username
     validate:
       - type: required
-        message: Some custom validation message
+        message: You need to pass <Field> parameter for safety reason. # <Field> will be replaced by fieldname
   - name: _imap_password
     validate:
       - type: required
