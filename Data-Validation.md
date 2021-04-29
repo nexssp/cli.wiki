@@ -18,7 +18,10 @@ input:
   - name: _imap_password
     validate:
       - type: required
-
+  - name: "myparam:_ok" # you can use prefixes
+    validate:
+      - type: required
+        message: You need to pass <Field> parameter for safety reason.
 output:
   - name: emailTotal
     validate:
