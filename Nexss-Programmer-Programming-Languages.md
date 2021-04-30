@@ -1,4 +1,4 @@
-## Programming languages implemented in Nexss Programmer. Updated: **21 April 2021**
+## Programming languages implemented in Nexss Programmer. Updated: **30 April 2021**
 
 | Language            | File Extensions | URL                               | NexssP Project | Linux | Mac | Win |
 | ------------------- | --------------- | --------------------------------- | -------------- | ----- | --- | --- |
@@ -13,19 +13,19 @@
 | C#                  | cs              | https://microsoft.com             | Yes            |       |     | Yes |
 | Clojure             | clj             | https://clojure.org               | Yes            | Yes   |     | Yes |
 | Coconut             | coco            | https://coconut-lang.org          | \* limited     |       |     | Yes |
-| Coffee Script       | coffee          | https://coffeescript.org          | Yes            |       |     | Yes |
+| Coffee Script       | coffee          | https://coffeescript.org          | Yes            | Yes   |     | Yes |
 | Crystal             | cr              | https://crystal-lang.org/         | Yes            | Yes   |     | Yes |
 | D                   | d               | https://dlang.org                 | Yes            | Yes   |     | Yes |
-| Dart                | dart            | https://dart.dev                  | Yes            |       |     | Yes |
-| Elixir              | exs             | https://elixir-lang.org           | Yes            |       |     | Yes |
-| Erlang              | erl             | https://www.erlang.org            | Yes            |       |     | Yes |
-| Fortran             | f90, f          | https://www.fortran.com           | \* limited     |       |     | Yes |
-| Go                  | go              | https://golang.org                | Yes            |       |     | Yes |
+| Dart                | dart            | https://dart.dev                  | Yes            | Yes   |     | Yes |
+| Elixir              | exs             | https://elixir-lang.org           | Yes            | Yes   |     | Yes |
+| Erlang              | erl             | https://www.erlang.org            | Yes            | Yes   |     | Yes |
+| Fortran             | f90, f          | https://www.fortran.com           | \* limited     | Yes   |     | Yes |
+| Go                  | go              | https://golang.org                | Yes            | Yes   |     | Yes |
 | Groovy              | groovy          | http://groovy-lang.org            | Yes            | Yes   |     | Yes |
 | Haskell             | hs              | https://www.haskell.org           | \* limited     |       |     | Yes |
 | Haxe                | hx              | https://haxe.org                  | Yes            |       |     | Yes |
-| HTML                | html            |                                   | -              |       |     | Yes |
-| Hy                  | hy              | https://docs.hylang.org           | \* limited     |       |     | Yes |
+| HTML                | html            |                                   | -              | Yes   |     | Yes |
+| Hy                  | hy              | https://docs.hylang.org           | Yes            | Yes   |     | Yes |
 | Java                | java            | https://www.java.com              | Yes            |       |     | Yes |
 | JSON                | json            | https://www.json.org              | Yes            | Yes   |     | Yes |
 | Julia               | jl              | https://julialang.org             | Yes            | Yes   |     | Yes |
@@ -44,9 +44,9 @@
 | R                   | r               | https://cran.r-project.org        | Yes            | Yes   |     | Yes |
 | Racket              | rkt             | https://racket-lang.org           | Yes            | Yes   |     | Yes |
 | Raku                | raku            | https://raku.org                  | Yes            | Yes   |     | Yes |
-| Ruby                | rb              | https://www.ruby-lang.org         | Yes            |       |     | Yes |
+| Ruby                | rb              | https://www.ruby-lang.org         | Yes            | Yes   |     | Yes |
 | Rust                | rs              | https://www.rust-lang.org         | Yes            | Yes   |     | Yes |
-| Scala               | scala           | https://www.scala-lang.org        | Yes            |       |     | Yes |
+| Scala               | scala           | https://www.scala-lang.org        | Yes            | Yes   |     | Yes |
 | Swift               | swift           | https://developer.apple.com/swift | Yes            | Yes   | Yes | No  |
 | TCL/TK              | tcl             | https://www.tcl.tk                | Yes            | Yes   |     | Yes |
 | TypeScript          | ts              | https://www.typescriptlang.org    | Yes            | Yes   |     | Yes |
