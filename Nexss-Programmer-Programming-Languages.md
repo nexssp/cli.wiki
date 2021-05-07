@@ -1,4 +1,4 @@
-## Programming languages implemented in Nexss Programmer. Updated: **30 April 2021**
+## Programming languages implemented in Nexss Programmer. Updated: **07 May 2021**
 
 | Language            | File Extensions | URL                               | NexssP Project | Linux | Mac | Win |
 | ------------------- | --------------- | --------------------------------- | -------------- | ----- | --- | --- |
@@ -50,7 +50,7 @@
 | Swift               | swift           | https://developer.apple.com/swift | Yes            | Yes   | Yes | No  |
 | TCL/TK              | tcl             | https://www.tcl.tk                | Yes            | Yes   |     | Yes |
 | TypeScript          | ts              | https://www.typescriptlang.org    | Yes            | Yes   |     | Yes |
-| V                   | v               | https://vlang.io/                 | \* limited     | Yes   |     | Yes |
+| V                   | v               | https://vlang.io/                 | Yes            | Yes   |     | Yes |
 | VBScript            | vbs             |                                   | \* limited     | No    |     | Yes |
 | Windows Script Host | wsf             |                                   | \* limited     | No    |     | Yes |
 | Zig                 | zig             | https://ziglang.org               | \* limited     |       |     | Yes |
