@@ -1,4 +1,5 @@
 ## Start
+
 ```sh
 nexss program.r
 nexss program.[any extension]
@@ -8,6 +9,8 @@ nexss file add my.rs --edit # Will open list of templates for particular languag
 nexss php run "print('x');" # 2.2.37+
 nexss py run "print('x')"  # 2.2.37+
 ```
+- **NEW:** easy shortcuts: `nexss py d` (creates file with default template), `nexss py h` (with helloWorld template), `nexss py e` (and empty file - if exists in the templates - !empty.[extension]) (2.4.8+)
+
 ## Cache
 
 Nexss Programmer keep cache from the language configurations for efficiency. Use `nexss cache rebuild` (2.2.38+) to rebuild cache.
@@ -16,15 +19,6 @@ Nexss Programmer keep cache from the language configurations for efficiency. Use
 nexss cache rebuild # 2.2.38+
 ```
 
-## Run different Nexss Programmer envs (different languages/packages/defaults etc)
-Nexss Programmer has special env variable which can be changed to work with different environment, cache etc.
-
-### Powershell
-```ps1
-$env:NEXSS_HOME_PATH = "C:/Users/mapoart/.nexssSomethingElse/"
-nexss -env --nocache # This page will confirm that env has been changed.
-[System.Environment]::SetEnvironmentVariable('NEXSS_HOME_PATH','C:/Users/mapoart/.nexssSomethingElse/',[System.EnvironmentVariableTarget]::User)
-```
 
 ## Quick/Helper functions (-)
 Nexss programmer has some quick functions which helps during development of Nexss Programmer packages but not only..
@@ -197,6 +191,16 @@ nexss test # displays available tests. If you are in the project it will look at
 nexss test languages # This is a long time taking command. It will install all compilers and test the languages by default and helloWorld templates to make sure everything works.
 
 
+
+## Run different Nexss Programmer envs (different languages/packages/defaults etc)
+Nexss Programmer has special env variable which can be changed to work with different environment, cache etc.
+
+### Powershell
+```ps1
+$env:NEXSS_HOME_PATH = "C:/Users/mapoart/.nexssSomethingElse/"
+nexss -env --nocache # This page will confirm that env has been changed.
+[System.Environment]::SetEnvironmentVariable('NEXSS_HOME_PATH','C:/Users/mapoart/.nexssSomethingElse/',[System.EnvironmentVariableTarget]::User)
+```
 
 ## Messages and Errors
 
