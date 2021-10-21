@@ -2,6 +2,8 @@ Nexss Programmer passing data between programs and modules/packages in JSON form
 
 See available validation possibilities by command `nexss -dev-validation`. **works only from 2.1.1+**
 
+- **NEW VALIDATION TYPE:** (2.5.47+) - **requiredOrIn** - so also can be passed as the argument. eg. nexss Input/OCR --file=myimagetotext.jpg OR nexss Input/OCR myimagetotext.jpg - both will work in this case. 
+
 Below example _will validate_ module that needs to have 2 **required** fields:
 
 -**input**: called 'file'  
