@@ -13,6 +13,8 @@ Each template may need extra operations, files and this can be configured per te
 
 ## Set default compiler, builder or package manager
 
+This works on: 2.4.x and 2.5.56+
+
 ```sh
 nexss lua default compiler # Shows the list of available compilers
 nexss lua default compiler lua54 # sets compiler to lua 5.3, 
