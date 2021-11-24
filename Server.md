@@ -1,6 +1,8 @@
 Nexss Programmer allows you to **share your work and cooperate** with other colleagues, friends etc. so others can see your issues immediately through network.
 
 ```sh
+nexss Id --nxsField --server # (the same as nxsField=nxsOut. The field nxsOut is used for automatic stream so base field as result. There are other fields like cwd, start and other user created.)
+
 nexss start --server # this will start the server 
 nexss myfile.jl --server # this will serve the result of myfile.jl to the network so you can open browser and see results http://localhost:8080/
 
