@@ -77,11 +77,12 @@ Nexss Programmer is not prepared fully to work on Linux and MacOS however core c
 
 ### Prepare environment
 
-Nexss Programmer uses **Powershell** to install some of the compilers. For now it will be like that until full implementation of Linux and/or MacOS is done. To Install Powershell on Linux:
+**NOTE: Powershell is now installed through Nexss Programmer.**
 
-- [Install Powershell On Linux](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-linux?view=powershell-7)
-- [Install Powershell on MacOS](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-7)
+~~Nexss Programmer uses **Powershell** to install some of the compilers. For now it will be like that until full implementation of Linux and/or MacOS is done. To Install Powershell on Linux:~~
 
+~~- [Install Powershell On Linux](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-linux?view=powershell-7)~~  
+~~- [Install Powershell on MacOS](https://docs.microsoft.com/pl-pl/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-7)~~
 ### Config files
 
 These should be straight forward as it takes some of the configuration from the Windows configuration files. Eg:
