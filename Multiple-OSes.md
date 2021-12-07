@@ -3,7 +3,12 @@
 ~~Nexss Programmer has now also installer for **Linux**. See: <https://github.com/nexssp/cli/blob/master/install/installNexssProgrammer.sh>~~
 ```sh
 npm i @nexssp/cli -g # installs package globally
+
+npx nexss help # runs without instalation
 ```
+
+See multiple OS example of commands here: [Commands](Commands)
+
 ### Different linux distributions
 Please see below for example how multiple distributions are handled in the linux configuration. The configuration are generated and saved in to the cache. (**SUDO **- is also stored in cache as cache is per user. So root has own cache folder in the home directory.)
 
