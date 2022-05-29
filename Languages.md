@@ -19,6 +19,10 @@ This works on: 2.4.x and 2.5.56+
 nexss lua default compiler # Shows the list of available compilers
 nexss lua default compiler lua54 # sets compiler to lua 5.3, 
 # note: you must pass correct compiler name.
+
+# use 'unset' to reset
+nexss [ext] default compiler unset
+nexss lua default compiler unset
 ```
 
 ## Set compiler per file
